@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kumar World | Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+    <!-- ADMIN LOGIN -->
+    <section id="loginSection" class="login-section">
+        <div class="login-card">
+
+            <img src="kumar-logo-tight.png"
+                 alt="Kumar World Logo"
+                 class="admin-logo">
+
+            <p class="welcome-text">WELCOME BACK</p>
+            <h1>Admin Login</h1>
+            <p class="login-subtitle">
+                Sign in to manage Kumar World enquiries.
+            </p>
+
+            <form id="adminLoginForm">
+
+                <label for="username">Username</label>
+                <input
+                    type="text"
+                    id="username"
+                    name="username"
+                    placeholder="Enter admin username"
+                    required
+                    autocomplete="username"
+                >
+
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Enter admin password"
+                    required
+                    autocomplete="current-password"
+                >
+
+                <button type="submit" id="loginButton">
+                    Login to Dashboard
+                </button>
+
+                <p id="loginMessage" class="message"></p>
+
+            </form>
+
+            <p class="secure-text">
+                Secure Admin Access | Kumar World
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- ADMIN DASHBOARD -->
+    <section id="dashboardSection" class="dashboard-section" hidden>
+
+        <aside class="sidebar">
+
+            <div class="sidebar-brand">
+                <img src="kumar-logo-tight.png" alt="Kumar World">
+                <span>ADMIN PANEL</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="#overview" class="active">
+                    <span>▦</span> Overview
+                </a>
+
+                <a href="#enquiries">
+                    <span>☷</span> Enquiries
+                </a>
+            </nav>
+
+            <button type="button" id="logoutButton" class="logout-button">
+                Logout
+            </button>
+
+        </aside>
+
+
+        <main class="dashboard-main">
+
+            <header class="dashboard-header">
+                <div>
+                    <p class="welcome-text">KUMAR WORLD MANAGEMENT</p>
+                    <h1>Dashboard Overview</h1>
+                </div>
+
+                <div class="admin-profile">
+                    <span class="profile-icon">A</span>
+                    <span>Administrator</span>
+                </div>
+            </header>
+
+
+            <!-- OVERVIEW -->
+            <section id="overview" class="overview-section">
+
+                <div class="stat-card">
+                    <p>Total Enquiries</p>
+                    <h2 id="totalEnquiries">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Today's Enquiries</p>
+                    <h2 id="todayEnquiries">0</h2>
+                </div>
+
+            </section>
+
+
+            <!-- ENQUIRIES -->
+            <section id="enquiries" class="enquiries-section">
+
+                <div class="section-heading">
+                    <div>
+                        <p class="welcome-text">CUSTOMER MANAGEMENT</p>
+                        <h2>Customer Enquiries</h2>
+                    </div>
+
+                    <button type="button" id="refreshButton">
+                        Refresh
+                    </button>
+                </div>
+
+                <div class="search-box">
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Search by name, mobile or email..."
+                    >
+                </div>
+
+                <p id="tableMessage" class="message"></p>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Customer Name</th>
+                                <th>Mobile</th>
+                                <th>Email Address</th>
+                                <th>Date & Time</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="enquiriesTableBody">
+                            <tr>
+                                <td colspan="5">
+                                    Please login to view enquiries.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </section>
+
+            <footer class="dashboard-footer">
+                © <span id="adminYear"></span> Kumar World. All Rights Reserved.
+            </footer>
+
+        </main>
+
+    </section>
+
+    <script src="admin.js"></script>
+
+</body>
+</html>
