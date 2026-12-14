@@ -421,7 +421,7 @@ app.post("/api/enquiries", async (req, res) => {
             return res.status(409).json({
                 success: false,
                 duplicate: true,
-                message: "This mobile number has already been submitted. Please try again after 30 days."
+                message: "This mobile number has already been submitted."
             });
         }
 
@@ -630,7 +630,7 @@ Kumar World Team
 
         return res.status(201).json({
             success: true,
-            message: "Thank you! Your enquiry has been saved successfully. Our team will contact you soon.",
+            message: "Thank you! Your enquiry has been received successfully. Our team will contact you soon.",
             enquiryId: enquiry._id
         });
 

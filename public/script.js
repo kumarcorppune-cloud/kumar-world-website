@@ -320,7 +320,7 @@ document.addEventListener("DOMContentLoaded", () => {
       document.body.classList.remove("popup-open");
 
       alert(
-        "Thank you! Your enquiry has been saved successfully. Our team will contact you soon."
+        "Thank you! Your enquiry has been received successfully. Our team will contact you soon."
       );
 
     } catch (error) {

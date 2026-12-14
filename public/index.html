@@ -544,6 +544,84 @@
       max-height: 60vh !important;
     }
   }
+
+  /* ==================================================
+     QR + DISCLAIMER BAND (maroon, white plain text)
+  ================================================== */
+
+  /* less empty space under the form note */
+  .contact {
+    padding-bottom: 50px !important;
+  }
+
+  .qr-band {
+    background: #4b101d;
+    padding: 55px 8%;
+    padding-right: 95px; /* keep clear of the floating buttons */
+  }
+
+  .qr-band-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 50px;
+  }
+
+  .qr-band-img {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    background: #ffffff;
+    padding: 8px;
+    flex-shrink: 0;
+    display: block;
+  }
+
+  .qr-band-text p {
+    color: #ffffff;
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.75;
+    margin: 0 0 12px;
+  }
+
+  .qr-band-text p:last-child {
+    margin-bottom: 0;
+  }
+
+  .qr-band-text .qr-band-title {
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+  }
+
+  @media (max-width: 900px) {
+    .qr-band {
+      padding: 40px 6%;
+    }
+
+    .qr-band-inner {
+      flex-direction: column;
+      align-items: center;
+      gap: 26px;
+    }
+
+    .qr-band-img {
+      width: 150px;
+      height: 150px;
+    }
+
+    .qr-band-text {
+      text-align: left;
+    }
+
+    .qr-band-text p {
+      font-size: 12.5px;
+    }
+  }
 </style>
 </head>
 
@@ -832,7 +910,7 @@
              autocomplete="name" required>
 
       <input name="mobile" type="tel"
-             placeholder="Mobile Number"
+             placeholder="+91 Mobile Number"
              autocomplete="tel"
              pattern="[0-9+\-\s]{10,15}" required>
 
@@ -853,6 +931,38 @@
       Your details will be used to respond to your enquiry.
     </p>
 
+  </section>
+
+  <!-- QR + DISCLAIMER BAND -->
+  <section class="qr-band" id="qrInfo">
+    <div class="qr-band-inner">
+
+      <img class="qr-band-img" src="qr-code.jpeg" alt="Scan QR code" loading="lazy">
+
+      <div class="qr-band-text">
+        <p class="qr-band-title">DISCLAIMER</p>
+
+        <p>This project is RERA registered. The information provided on this website is intended exclusively for informational purposes and should not be construed as an offer of services.</p>
+
+        <p>Kumar Park Imperial by Kumar World. Channel Partner RERA Number: A52100000378.<br>
+        Project RERA PR1261012600792</p>
+
+        <p>The pricing information presented on this website is subject to alteration without advance notification, and the availability of properties cannot be guaranteed.</p>
+
+        <p>The images showcased on this website are for representational purposes only and may not accurately reflect the actual properties.</p>
+
+        <p>We may share your data with Real Estate Regulatory Authority (RERA) registered developers for further processing as necessary. Additionally, we may send updates and information to the mobile number or email address registered with us.</p>
+
+        <p>All rights reserved. The content, design, and information on this website are protected by copyright and other intellectual property rights. Any unauthorized use or reproduction of the content may violate applicable laws.</p>
+
+        <p>For accurate and up-to-date information regarding services, pricing, availability, and any other details, please contact us directly through the contact information provided on this website.</p>
+
+        <p>Thank you for visiting our website.</p>
+
+        <p>© 2026 Kumar World. All rights reserved.</p>
+      </div>
+
+    </div>
   </section>
 
 </main>
@@ -937,7 +1047,7 @@
              placeholder="Your Name" autocomplete="name" required>
 
       <input name="mobile" type="tel"
-             placeholder="Mobile Number" autocomplete="tel"
+             placeholder="+91 Mobile Number" autocomplete="tel"
              pattern="[0-9+\-\s]{10,15}" required>
 
       <input name="email" type="email"
