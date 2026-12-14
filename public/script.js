@@ -177,7 +177,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const submittedKey = "kpi_lead_submitted";
   const nextKey = "kpi_popup_next_show";
 
-  const delay = 2 * 60 * 1000;
+  const delay = 30 * 1000;
 
   let timer = null;
 
@@ -249,6 +249,17 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
 
+    // "I'm not a robot" checkbox: must be ticked to submit
+    const humanBox = form.querySelector('input[name="human"]');
+
+    if (humanBox && !humanBox.checked) {
+      humanBox.setCustomValidity(
+        "Please tick the box to confirm you are not a robot."
+      );
+      humanBox.reportValidity();
+      return;
+    }
+
     const data = new FormData(form);
 
     const lead = {
@@ -299,7 +310,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       clearTimeout(timer);
 
-      form.reset();
+      form.reset(); // also unticks the checkbox
 
       if (popup) {
         popup.classList.remove("active");

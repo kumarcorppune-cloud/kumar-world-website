@@ -17,42 +17,32 @@ const PORT = process.env.PORT || 5000;
 // ENVIRONMENT CHECK
 // =============================================
 
-if (
-    !process.env.MONGODB_URI ||
-    !process.env.ADMIN_USERNAME ||
-    !process.env.ADMIN_PASSWORD_HASH ||
-    !process.env.SESSION_SECRET
-) {
-    console.error("Missing required settings in .env file.");
-    process.exit(1);
+const requiredVariables = [
+    "MONGODB_URI",
+    "ADMIN_USERNAME",
+    "ADMIN_PASSWORD_HASH",
+    "SESSION_SECRET"
+];
+
+const missingVariables = requiredVariables.filter(
+    (key) => !process.env[key]
+);
+
+if (missingVariables.length > 0) {
+    throw new Error(
+        `Missing required environment variables: ${missingVariables.join(", ")}`
+    );
 }
 
+// Vercel runs behind a proxy
+app.set("trust proxy", 1);
+
 // =============================================
-// MIDDLEWARE
+// BASIC MIDDLEWARE
 // =============================================
 
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
-
-app.use(
-    session({
-        name: "kumarworld_admin_sid",
-        secret: process.env.SESSION_SECRET,
-        resave: false,
-        saveUninitialized: false,
-        store: MongoStore.create({
-            mongoUrl: process.env.MONGODB_URI,
-            collectionName: "adminSessions",
-            ttl: 60 * 60 * 8
-        }),
-        cookie: {
-            httpOnly: true,
-            secure: false,
-            sameSite: "strict",
-            maxAge: 1000 * 60 * 60 * 8
-        }
-    })
-);
 
 // =============================================
 // MONGODB ENQUIRY MODEL
@@ -132,7 +122,6 @@ const PhoneCooldown = mongoose.model(
 
 // =============================================
 // PERMANENT EMAIL RESTRICTION MODEL
-// ONE EMAIL = ONE ENQUIRY FOREVER
 // =============================================
 
 const emailClaimSchema = new mongoose.Schema({
@@ -162,6 +151,88 @@ const EmailClaim = mongoose.model(
     emailClaimSchema,
     "emailClaims"
 );
+
+// =============================================
+// MONGODB CONNECTION - VERCEL COMPATIBLE
+// =============================================
+
+let dbConnectionPromise = null;
+
+async function connectDatabase() {
+    if (mongoose.connection.readyState === 1) {
+        return;
+    }
+
+    if (!dbConnectionPromise) {
+        dbConnectionPromise = mongoose.connect(
+            process.env.MONGODB_URI
+        )
+            .then(async () => {
+                console.log("MongoDB Connected Successfully!");
+
+                await Enquiry.init();
+                await PhoneCooldown.init();
+                await EmailClaim.init();
+
+                console.log("30-Day Mobile Number Protection Ready!");
+                console.log("Permanent Email Protection Ready!");
+                console.log("Unique PWC Coupon Code System Ready!");
+            })
+            .catch((error) => {
+                dbConnectionPromise = null;
+                throw error;
+            });
+    }
+
+    await dbConnectionPromise;
+}
+
+// =============================================
+// SESSION CONFIGURATION
+// =============================================
+
+app.use(
+    session({
+        name: "kumarworld_admin_sid",
+        secret: process.env.SESSION_SECRET,
+        resave: false,
+        saveUninitialized: false,
+
+        store: MongoStore.create({
+            mongoUrl: process.env.MONGODB_URI,
+            collectionName: "adminSessions",
+            ttl: 60 * 60 * 8
+        }),
+
+        cookie: {
+            httpOnly: true,
+            secure: process.env.NODE_ENV === "production",
+            sameSite: "strict",
+            maxAge: 1000 * 60 * 60 * 8
+        }
+    })
+);
+
+// =============================================
+// ENSURE DATABASE CONNECTION BEFORE API ROUTES
+// =============================================
+
+app.use(async (req, res, next) => {
+    try {
+        await connectDatabase();
+        next();
+    } catch (error) {
+        console.error(
+            "MongoDB connection failed:",
+            error.message
+        );
+
+        res.status(503).json({
+            success: false,
+            message: "Database connection unavailable."
+        });
+    }
+});
 
 // =============================================
 // PWC COUPON CODE GENERATOR
@@ -234,10 +305,6 @@ app.get("/api/status", (req, res) => {
 
 // =============================================
 // CUSTOMER ENQUIRY
-// VALID MOBILE
-// 30-DAY MOBILE LIMIT
-// PERMANENT EMAIL LIMIT
-// UNIQUE PWC COUPON
 // =============================================
 
 app.post("/api/enquiries", async (req, res) => {
@@ -245,6 +312,7 @@ app.post("/api/enquiries", async (req, res) => {
     let cooldownToken = "";
     let emailClaimToken = "";
     let enquirySaved = false;
+    let email = "";
 
     const releaseClaims = async () => {
         if (enquirySaved) return;
@@ -264,8 +332,6 @@ app.post("/api/enquiries", async (req, res) => {
         }
     };
 
-    let email = "";
-
     try {
         const name = String(req.body.name || "").trim();
 
@@ -284,7 +350,7 @@ app.post("/api/enquiries", async (req, res) => {
             });
         }
 
-        // EMAIL FORMAT VALIDATION
+        // EMAIL VALIDATION
 
         if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
             return res.status(400).json({
@@ -293,7 +359,7 @@ app.post("/api/enquiries", async (req, res) => {
             });
         }
 
-        // MOBILE FORMAT VALIDATION
+        // MOBILE VALIDATION
 
         if (!/^[+\d\s()-]+$/.test(rawPhone)) {
             return res.status(400).json({
@@ -324,10 +390,7 @@ app.post("/api/enquiries", async (req, res) => {
 
         const now = new Date();
 
-        // =============================================
-        // CHECK EMAIL IN ALL OLD ENQUIRIES
-        // PERMANENT RESTRICTION
-        // =============================================
+        // CHECK PERMANENT EMAIL RESTRICTION
 
         const existingEmail = await Enquiry.findOne({
             email
@@ -341,9 +404,7 @@ app.post("/api/enquiries", async (req, res) => {
             });
         }
 
-        // =============================================
-        // CHECK MOBILE IN LAST 30 DAYS
-        // =============================================
+        // CHECK 30-DAY MOBILE RESTRICTION
 
         const thirtyDaysAgo = new Date(
             now.getTime() - 30 * 24 * 60 * 60 * 1000
@@ -364,10 +425,7 @@ app.post("/api/enquiries", async (req, res) => {
             });
         }
 
-        // =============================================
         // CLAIM EMAIL PERMANENTLY
-        // UNIQUE MONGODB INDEX PREVENTS DUPLICATES
-        // =============================================
 
         emailClaimToken = crypto.randomUUID();
 
@@ -376,7 +434,6 @@ app.post("/api/enquiries", async (req, res) => {
                 email,
                 token: emailClaimToken
             });
-
         } catch (emailError) {
             if (emailError.code === 11000) {
                 emailClaimToken = "";
@@ -391,9 +448,7 @@ app.post("/api/enquiries", async (req, res) => {
             throw emailError;
         }
 
-        // =============================================
         // CLAIM 30-DAY MOBILE COOLDOWN
-        // =============================================
 
         cooldownToken = crypto.randomUUID();
 
@@ -422,7 +477,6 @@ app.post("/api/enquiries", async (req, res) => {
                     runValidators: true
                 }
             );
-
         } catch (claimError) {
             if (claimError.code === 11000) {
                 await releaseClaims();
@@ -438,9 +492,7 @@ app.post("/api/enquiries", async (req, res) => {
             throw claimError;
         }
 
-        // =============================================
-        // GENERATE UNIQUE PWC COUPON + SAVE ENQUIRY
-        // =============================================
+        // GENERATE UNIQUE COUPON AND SAVE ENQUIRY
 
         let enquiry = null;
 
@@ -458,7 +510,6 @@ app.post("/api/enquiries", async (req, res) => {
 
                     enquirySaved = true;
                     break;
-
                 } catch (saveError) {
                     if (
                         saveError.code === 11000 &&
@@ -479,7 +530,6 @@ app.post("/api/enquiries", async (req, res) => {
                     "Could not generate a unique coupon code. Please try again."
                 );
             }
-
         } catch (saveError) {
             await releaseClaims();
 
@@ -489,10 +539,7 @@ app.post("/api/enquiries", async (req, res) => {
             throw saveError;
         }
 
-        // =============================================
         // SEND ADMIN AND CUSTOMER EMAILS
-        // COUPON ONLY GOES TO ADMIN
-        // =============================================
 
         try {
             if (
@@ -500,7 +547,7 @@ app.post("/api/enquiries", async (req, res) => {
                 !process.env.EMAIL_APP_PASSWORD
             ) {
                 throw new Error(
-                    "Gmail credentials are missing in .env"
+                    "Gmail credentials are missing."
                 );
             }
 
@@ -574,7 +621,6 @@ Kumar World Team
                     results[1].reason.message
                 );
             }
-
         } catch (emailError) {
             console.error(
                 "Email sending failed:",
@@ -795,7 +841,7 @@ app.post("/api/admin/logout", (req, res) => {
 
         res.clearCookie("kumarworld_admin_sid", {
             httpOnly: true,
-            secure: false,
+            secure: process.env.NODE_ENV === "production",
             sameSite: "strict"
         });
 
@@ -818,42 +864,43 @@ app.use("/api", (req, res) => {
 });
 
 // =============================================
-// SERVE WEBSITE FILES
+// SERVE WEBSITE FILES LOCALLY
+// Frontend files are inside public folder
 // =============================================
 
-app.use(express.static(__dirname));
+app.use(express.static(path.join(__dirname, "public")));
 
 app.get("/", (req, res) => {
-    res.sendFile(path.join(__dirname, "index.html"));
+    res.sendFile(
+        path.join(__dirname, "public", "index.html")
+    );
 });
 
 // =============================================
-// CONNECT MONGODB AND START SERVER
+// LOCAL COMPUTER: START SERVER
 // =============================================
 
-mongoose.connect(process.env.MONGODB_URI)
-    .then(async () => {
-        console.log("MongoDB Connected Successfully!");
-
-        await Enquiry.init();
-        await PhoneCooldown.init();
-        await EmailClaim.init();
-
-        console.log("30-Day Mobile Number Protection Ready!");
-        console.log("Permanent Email Protection Ready!");
-        console.log("Unique PWC Coupon Code System Ready!");
-
-        app.listen(PORT, () => {
-            console.log(
-                `Kumar World server running at http://localhost:${PORT}`
+if (require.main === module) {
+    connectDatabase()
+        .then(() => {
+            app.listen(PORT, () => {
+                console.log(
+                    `Kumar World server running at http://localhost:${PORT}`
+                );
+            });
+        })
+        .catch((error) => {
+            console.error(
+                "MongoDB connection failed:",
+                error.message
             );
-        });
-    })
-    .catch((error) => {
-        console.error(
-            "MongoDB connection failed:",
-            error.message
-        );
 
-        process.exit(1);
-    });
+            process.exit(1);
+        });
+}
+
+// =============================================
+// VERCEL: EXPORT EXPRESS APP
+// =============================================
+
+module.exports = app;

@@ -6213,3 +6213,30 @@ body.popup-open {
 .contact .section-heading h2 em {
     color: #4b101c !important;
 }
+/* ---------- "I'M NOT A ROBOT" CHECKBOX ---------- */
+.lead-form .human-check {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 12px !important;
+  padding: 14px 16px !important;
+  background: #ffffff !important;
+  border: 1px solid #d6cdbf !important;
+  font-family: "Montserrat", sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  color: #4b101d !important;
+  cursor: pointer !important;
+  text-align: left !important;
+}
+
+.lead-form .human-check input[type="checkbox"] {
+  width: 20px !important;
+  height: 20px !important;
+  min-width: 20px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  accent-color: #c9a45c !important;
+  cursor: pointer !important;
+  flex: none !important;
+}

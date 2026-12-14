@@ -495,6 +495,55 @@
     .overview-copy p.overview-price strong { font-size: 38px !important; }
     .overview-copy ul.overview-points li { font-size: 16px !important; }
   }
+
+  /* ==================================================
+     3 BHK RESIDENCES: VIDEO FITS THE SCREEN
+     (only the video layout, no color changes)
+  ================================================== */
+  .residences {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, .9fr) !important;
+    gap: 50px !important;
+    align-items: center !important;
+    padding: 90px 4% !important;
+    overflow: hidden !important;
+  }
+
+  .residence-photo-wrap {
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  .residence-video {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 16 / 9 !important;
+    object-fit: cover !important;
+    box-shadow: 0 22px 50px rgba(0, 0, 0, 0.40) !important;
+  }
+
+  /* smaller laptops: video and text share the space more evenly */
+  @media (max-width: 1100px) {
+    .residences {
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) !important;
+      gap: 32px !important;
+    }
+  }
+
+  /* tablet and phone: video on top, text below */
+  @media (max-width: 900px) {
+    .residences {
+      grid-template-columns: minmax(0, 1fr) !important;
+      gap: 28px !important;
+      padding: 62px 6% !important;
+    }
+
+    .residence-video {
+      max-height: 60vh !important;
+    }
+  }
 </style>
 </head>
 
@@ -790,7 +839,12 @@
       <input name="email" type="email"
              placeholder="Email Address"
              autocomplete="email" required>
-
+<label class="human-check">
+  <input type="checkbox" name="human" required
+         oninvalid="this.setCustomValidity('Please tick the box to confirm you are not a robot.')"
+         onchange="this.setCustomValidity('')">
+  <span>I'm not a robot</span>
+</label>
       <button class="gold-button" type="submit">Submit Enquiry</button>
 
     </form>
@@ -888,7 +942,12 @@
 
       <input name="email" type="email"
              placeholder="Email Address" autocomplete="email" required>
-
+<label class="human-check">
+  <input type="checkbox" name="human" required
+         oninvalid="this.setCustomValidity('Please tick the box to confirm you are not a robot.')"
+         onchange="this.setCustomValidity('')">
+  <span>I'm not a robot</span>
+</label>
       <button class="gold-button" type="submit">Submit Details</button>
 
     </form>

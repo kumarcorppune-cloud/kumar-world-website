@@ -1,7 +1,9 @@
+
 {
   "name": "kumar-world-website",
   "version": "1.0.0",
   "description": "Kumar Park Imperial - Kumar World",
+  "type": "commonjs",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
