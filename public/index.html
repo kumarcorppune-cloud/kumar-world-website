@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,8 +6,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#3b0d18">
 
-<title>Kumar Park Imperial | Kumar World | Hadapsar, Pune</title>
-<meta name="description" content="Kumar Park Imperial by Kumar World, Hadapsar, Pune. Premium 3 BHK residences, 1100 - 1200 Sq.Ft. carpet area, starting at ₹1.79 Cr all-inclusive.">
+<title>Kumar Park Imperial | Official Website | Kumar World</title>
+<meta name="description" content="Kumar Park Imperial by Kumar World, Hadapsar, Pune. Premium 3 BHK residences, 1129 - 1345 Sq.Ft. carpet area, starting at ₹1.60 Cr all-inclusive.">
 
 <link rel="icon" type="image/png" href="kumar-logo-tight.png">
 <link rel="stylesheet" href="style.css">
@@ -15,9 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-<!-- EXTRA STYLES (no need to edit style.css) -->
 <style>
-  /* ---------- OVERVIEW DETAILS ---------- */
   .overview-copy p.overview-area {
     font-size: 22px !important;
     line-height: 1.6 !important;
@@ -79,7 +78,6 @@
     font-size: 15px !important;
   }
 
-  /* ---------- HEADER MENU - EASIER TO READ ---------- */
   .navigation {
     gap: 30px !important;
   }
@@ -95,7 +93,6 @@
     font-size: 14px !important;
   }
 
-  /* ---------- HEADER: LOGO A LITTLE SMALLER ---------- */
   .site-header {
     height: 105px !important;
     min-height: 105px !important;
@@ -128,12 +125,11 @@
     line-height: 1.1 !important;
   }
 
-  /* ---------- FOOTER: LOGO A LITTLE SMALLER ---------- */
   .site-footer {
     min-height: 90px !important;
     padding-top: 10px !important;
     padding-bottom: 10px !important;
-    padding-right: 95px !important; /* keep clear of the floating buttons */
+    padding-right: 95px !important;
   }
 
   .site-footer .footer-brand {
@@ -167,7 +163,6 @@
     color: #4b101d !important;
   }
 
-  /* ---------- FOOTER TEXT - EASIER TO READ ---------- */
   .site-footer > p,
   .site-footer .copyright {
     font-size: 14px !important;
@@ -176,11 +171,6 @@
     color: #4b101d !important;
   }
 
-  /* ==================================================
-     PREMIUM FLOATING BUTTONS: CALL / WHATSAPP / CAB
-     Vertical stack on the right side, centered
-     in the middle of the screen (top to bottom).
-  ================================================== */
   .fab-stack a.float-button {
     position: fixed !important;
     right: 22px !important;
@@ -202,7 +192,6 @@
     z-index: 500 !important;
   }
 
-  /* stop the older pulse animation from the other CSS */
   #callFloat,
   #whatsappFloat,
   #cabFloat {
@@ -215,34 +204,34 @@
     display: block;
   }
 
-  /* CALL: green + white phone */
   #callFloat {
     top: calc(50% - 96px) !important;
     bottom: auto !important;
     background: #1e9e4a !important;
   }
+
   #callFloat svg {
     fill: #ffffff;
   }
 
-  /* WHATSAPP: official green + white logo */
   #whatsappFloat {
     top: calc(50% - 28px) !important;
     bottom: auto !important;
     background: #25d366 !important;
   }
+
   #whatsappFloat svg {
     fill: #ffffff;
     width: 30px;
     height: 30px;
   }
 
-  /* CAB: gold + maroon car */
   #cabFloat {
     top: calc(50% + 40px) !important;
     bottom: auto !important;
     background: #c9a45c !important;
   }
+
   #cabFloat svg {
     fill: #4b101d;
   }
@@ -253,7 +242,6 @@
     box-shadow: 0 12px 28px rgba(41, 8, 16, 0.45) !important;
   }
 
-  /* label that slides out on hover (desktop) */
   .fab-stack a.float-button::before {
     content: attr(data-label);
     position: absolute;
@@ -279,7 +267,6 @@
     transform: translateY(-50%) translateX(0);
   }
 
-  /* soft pulse ring */
   .fab-stack a.float-button::after {
     content: "";
     position: absolute;
@@ -300,7 +287,6 @@
     70%, 100% { transform: scale(1.5); opacity: 0; }
   }
 
-  /* ---------- HERO FITS THE SCREEN (desktop) ---------- */
   @media (min-width: 901px) {
     .hero {
       height: calc(100vh - 195px) !important;
@@ -313,7 +299,6 @@
     }
   }
 
-  /* ---------- SMALLER LAPTOPS ---------- */
   @media (max-width: 1200px) {
     .navigation {
       gap: 20px !important;
@@ -329,13 +314,7 @@
     }
   }
 
-  /* ==================================================
-     PHONE / TABLET MENU
-     Hidden by default. Opens ONLY when the 3 lines
-     (☰) are tapped. Tap again or tap a link to close.
-  ================================================== */
   @media (max-width: 900px) {
-
     .site-header {
       position: relative !important;
       z-index: 300 !important;
@@ -343,7 +322,6 @@
       min-height: 80px !important;
     }
 
-    /* 3 lines button */
     .menu-toggle {
       display: flex !important;
       flex-direction: column !important;
@@ -362,7 +340,6 @@
       background: #4b101d !important;
     }
 
-    /* MENU: HIDDEN until the button is tapped */
     .navigation {
       display: none !important;
       position: absolute !important;
@@ -378,7 +355,6 @@
       box-shadow: 0 14px 24px rgba(59, 10, 24, 0.18) !important;
     }
 
-    /* MENU: OPEN after tapping the 3 lines */
     .navigation.active {
       display: flex !important;
     }
@@ -421,7 +397,6 @@
       font-size: 15px !important;
     }
 
-    /* ---------- NEAT MOBILE FOOTER ---------- */
     .site-footer {
       display: flex !important;
       flex-direction: column !important;
@@ -451,7 +426,6 @@
       line-height: 1.5 !important;
     }
 
-    /* ---------- FLOATING BUTTONS ON PHONE (centered) ---------- */
     .fab-stack a.float-button {
       right: 14px !important;
       width: 50px !important;
@@ -496,10 +470,6 @@
     .overview-copy ul.overview-points li { font-size: 16px !important; }
   }
 
-  /* ==================================================
-     3 BHK RESIDENCES: VIDEO FITS THE SCREEN
-     (only the video layout, no color changes)
-  ================================================== */
   .residences {
     display: grid !important;
     grid-template-columns: minmax(0, 1.6fr) minmax(0, .9fr) !important;
@@ -524,7 +494,6 @@
     box-shadow: 0 22px 50px rgba(0, 0, 0, 0.40) !important;
   }
 
-  /* smaller laptops: video and text share the space more evenly */
   @media (max-width: 1100px) {
     .residences {
       grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) !important;
@@ -532,7 +501,6 @@
     }
   }
 
-  /* tablet and phone: video on top, text below */
   @media (max-width: 900px) {
     .residences {
       grid-template-columns: minmax(0, 1fr) !important;
@@ -545,11 +513,6 @@
     }
   }
 
-  /* ==================================================
-     QR + DISCLAIMER BAND (maroon, white plain text)
-  ================================================== */
-
-  /* less empty space under the form note */
   .contact {
     padding-bottom: 50px !important;
   }
@@ -557,7 +520,7 @@
   .qr-band {
     background: #4b101d;
     padding: 55px 8%;
-    padding-right: 95px; /* keep clear of the floating buttons */
+    padding-right: 95px;
   }
 
   .qr-band-inner {
@@ -622,16 +585,21 @@
       font-size: 12.5px;
     }
   }
+
+  /* Official Website URL anchor */
+  .official-anchor {
+    display: block;
+    height: 0;
+    scroll-margin-top: 0;
+  }
 </style>
 </head>
 
 <body>
 <div class="site-shell">
 
-<!-- HEADER -->
 <header class="site-header">
-
-  <a class="brand" href="#home" aria-label="Kumar Park Imperial home">
+  <a class="brand" href="#official-website" aria-label="Kumar Park Imperial Official Website">
     <img id="headerLogo" class="brand-logo" src="kumar-logo-tight.png" alt="Kumar World logo">
     <span class="brand-separator"></span>
     <span class="brand-project">KUMAR PARK<br>IMPERIAL</span>
@@ -647,46 +615,24 @@
     <a href="#gallery">Gallery</a>
     <a href="#residences">Residences</a>
     <a href="#location">Location</a>
-    <a class="nav-cta" href="#contact">Enquire Now</a>
+    <a class="nav-cta" href="https://wa.me/919029511365?text=Hello%2C%20I%20am%20interested%20in%20Kumar%20Park%20Imperial.%20Please%20share%20the%20project%20details." target="_blank" rel="noopener noreferrer">Enquire Now</a>
   </nav>
-
 </header>
 
-<!-- MAIN SCROLLING CONTENT -->
 <main class="main-scroll" id="mainScroll">
 
-<!-- ==========================================
-     HERO SECTION - CINEMATIC BACKGROUND VIDEO
-========================================== -->
-
+<span id="official-website" class="official-anchor"></span>
 <section class="hero" id="home">
-
-  <!-- BACKGROUND VIDEO -->
-  <video
-    class="hero-video"
-    autoplay
-    muted
-    loop
-    playsinline
-    preload="auto"
-    aria-label="Kumar Park Imperial residential video">
-
+  <video class="hero-video" autoplay muted loop playsinline preload="auto" aria-label="Kumar Park Imperial residential video">
     <source src="hero-residential-film.webm" type="video/webm">
     <source src="hero-residential-film.mp4" type="video/mp4">
-
     Your browser does not support HTML video.
-
   </video>
 
-  <!-- DARK MAROON OVERLAY -->
   <div class="hero-shade"></div>
 
-  <!-- HERO CONTENT -->
   <div class="hero-content">
-
-    <p class="eyebrow">
-      A NEW ADDRESS OF DISTINCTION
-    </p>
+    <p class="eyebrow">A NEW ADDRESS OF DISTINCTION</p>
 
     <h1>
       Elevate Your Life.<br>
@@ -704,272 +650,267 @@
       <span>HADAPSAR, PUNE</span>
     </div>
 
-    <a class="gold-button" href="#contact">
+    <a class="gold-button" href="https://wa.me/919029511365?text=Hello%2C%20I%20am%20interested%20in%20Kumar%20Park%20Imperial.%20Please%20share%20the%20project%20details." target="_blank" rel="noopener noreferrer">
       Register Your Interest
     </a>
 
-    <p class="coming-soon">
-      NEW LAUNCH
-    </p>
-
+    <p class="coming-soon">NEW LAUNCH</p>
   </div>
 
-  <!-- SCROLL INDICATOR -->
   <div class="scroll-cue">
     SCROLL TO EXPLORE
     <span></span>
   </div>
-
 </section>
 
-<!-- END HERO SECTION -->
+<section class="section overview" id="overview">
+  <div class="section-heading">
+    <p class="eyebrow">INTRODUCING</p>
+    <h2>Welcome to <em>Kumar Park Imperial</em></h2>
+    <p>Premium Residences at Hadapsar, Pune</p>
+  </div>
 
+  <div class="overview-grid">
+    <img class="overview-photo"
+         src="township-overview.jpg"
+         alt="Kumar Park Imperial residential township, Hadapsar, Pune"
+         loading="lazy">
 
-  <!-- TOWNSHIP OVERVIEW -->
-  <section class="section overview" id="overview">
+    <div class="overview-copy">
+      <p class="eyebrow">KUMAR PARK IMPERIAL</p>
+      <h3>Experience Premium<br>3 BHK Living</h3>
 
-    <div class="section-heading">
-      <p class="eyebrow">INTRODUCING</p>
-      <h2>Welcome to <em>Kumar Park Imperial</em></h2>
-      <p>
-        Premium Residences at Hadapsar, Pune
-      </p>
-    </div>
-
-    <div class="overview-grid">
-
-      <img class="overview-photo"
-           src="township-overview.jpg"
-           alt="Kumar Park Imperial residential township, Hadapsar, Pune"
-           loading="lazy">
-
-      <div class="overview-copy">
-        <p class="eyebrow">KUMAR PARK IMPERIAL</p>
-        <h3>Experience Premium<br>3 BHK Living</h3>
-
-        <p class="overview-area">
-          Discover thoughtfully designed spacious residences with carpet areas ranging from
-          <strong>1100 – 1200 Sq.Ft.</strong>
-        </p>
-
-        <p class="overview-price">
-          Starting at <strong>₹1.79 Cr</strong> (All-Inclusive)*
-        </p>
-
-        <ul class="overview-points">
-          <li><span>◆</span> Exclusive Priority Pass</li>
-          <li><span>◆</span> Priority Access at ₹3 Lakhs Only</li>
-          <li><span>◆</span> Prime Hadapsar Location</li>
-        </ul>
-
-        <a class="text-link" href="#contact">
-          Register Your Interest <span>→</span>
-        </a>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- PROJECT GALLERY -->
-  <section class="section gallery" id="gallery">
-
-    <div class="section-heading">
-      <p class="eyebrow">THE KUMAR PARK IMPERIAL CAMPAIGN</p>
-      <h2>Discover Future <em>Living</em></h2>
-      <p>Explore the original project creatives shared for Kumar Park Imperial.</p>
-    </div>
-
-    <div class="promo-grid">
-
-      <article class="promo-card">
-        <img src="campaign-1.png" alt="Kumar Park Imperial campaign 1" loading="lazy">
-        <div class="promo-caption">
-          <h3>Discover Future Living</h3>
-          <p>A glimpse of thoughtfully imagined 3 BHK living.</p>
-        </div>
-      </article>
-
-      <article class="promo-card">
-        <img src="campaign-2.png" alt="Kumar Park Imperial campaign 2" loading="lazy">
-        <div class="promo-caption">
-          <h3>A New Address of Life</h3>
-          <p>Discover the lifestyle vision at Hadapsar.</p>
-        </div>
-      </article>
-
-      <article class="promo-card">
-        <img src="campaign-3.png" alt="Kumar Park Imperial campaign 3" loading="lazy">
-        <div class="promo-caption">
-          <h3>Designed Around You</h3>
-          <p>Spaces envisioned for contemporary living.</p>
-        </div>
-      </article>
-
-      <article class="promo-card">
-        <img src="campaign-4.png" alt="Kumar Park Imperial campaign 4" loading="lazy">
-        <div class="promo-caption">
-          <h3>Life Along the Skyline</h3>
-          <p>A fresh perspective on elevated living.</p>
-        </div>
-      </article>
-
-      <article class="promo-card">
-        <img src="campaign-5.png" alt="Kumar Park Imperial campaign 5" loading="lazy">
-        <div class="promo-caption">
-          <h3>Your Future, Your Address</h3>
-          <p>Explore the Kumar Park Imperial campaign.</p>
-        </div>
-      </article>
-
-      <article class="promo-card">
-        <img src="campaign-6.png" alt="Kumar Park Imperial campaign 6" loading="lazy">
-        <div class="promo-caption">
-          <h3>A Life Well Designed</h3>
-          <p>Discover future living at Kumar Park Imperial.</p>
-        </div>
-      </article>
-
-    </div>
-  </section>
-
-  <!-- RESIDENCES -->
-  <section class="section residences" id="residences">
-
-    <div class="residence-photo-wrap">
-      <video
-        class="residence-video"
-        src="residences-video.mp4"
-        autoplay
-        muted
-        loop
-        playsinline
-        preload="auto"
-        aria-label="Kumar Park Imperial 3 BHK residence walkthrough">
-      </video>
-    </div>
-
-    <div class="residence-copy">
-      <p class="eyebrow">YOUR IMPERIAL ADDRESS</p>
-      <h2>3 BHK <em>Residences</em></h2>
-
-      <p>
-        Discover the upcoming residential offering at Kumar Park Imperial, Hadapsar, Pune.
+      <p class="overview-area">
+        Discover thoughtfully designed spacious residences with carpet areas ranging from
+        <strong>1129 – 1345 Sq.Ft.</strong>
       </p>
 
-      <a class="gold-button" href="#contact">Enquire Now</a>
-
-      <p class="disclaimer">
-        Project specifications and availability are subject to official confirmation.
-      </p>
-    </div>
-
-  </section>
-
-  <!-- LOCATION -->
-  <section class="section location" id="location">
-
-    <div class="location-copy">
-      <p class="eyebrow">A CONNECTED ADDRESS</p>
-      <h2>Located in <em>Hadapsar, Pune</em></h2>
-
-      <p>
-        Kumar Park Imperial by Kumar World, Hadapsar, Pune, Maharashtra.
+      <p class="overview-price">
+        Starting at <strong>₹1.60 Cr</strong> (All-Inclusive)*
       </p>
 
-      <a class="gold-button"
-         href="https://maps.app.goo.gl/XHXNWGJePBKnvXeT9?g_st=iw"
-         target="_blank" rel="noopener noreferrer">
-        Explore on Google Maps
+      <ul class="overview-points">
+        <li><span>◆</span> Exclusive Priority Pass</li>
+        <li><span>◆</span> Priority Access at ₹3 Lakhs Only</li>
+        <li><span>◆</span> Prime Hadapsar Location</li>
+      </ul>
+
+      <a class="text-link" href="https://wa.me/919029511365?text=Hello%2C%20I%20am%20interested%20in%20Kumar%20Park%20Imperial.%20Please%20share%20the%20project%20details." target="_blank" rel="noopener noreferrer">
+        Register Your Interest <span>→</span>
       </a>
     </div>
+  </div>
+</section>
 
-    <div class="map-frame">
-      <iframe
-        src="https://maps.google.com/maps?q=Hadapsar%2C%20Pune&t=&z=13&ie=UTF8&iwloc=&output=embed"
-        title="Hadapsar Pune map"
-        loading="lazy"
-        referrerpolicy="no-referrer-when-downgrade">
-      </iframe>
-    </div>
+<section class="section gallery" id="gallery">
+  <div class="section-heading">
+    <p class="eyebrow">THE KUMAR PARK IMPERIAL CAMPAIGN</p>
+    <h2>Discover Future <em>Living</em></h2>
+    <p>Explore the original project creatives shared for Kumar Park Imperial.</p>
+  </div>
 
-  </section>
+  <div class="promo-grid">
 
-  <!-- CONTACT FORM -->
-  <section class="section contact" id="contact">
+    <article class="promo-card">
+      <a class="promo-image-link" href="https://wa.me/919029511365?text=Hello%2C%20I%20am%20interested%20in%20Kumar%20Park%20Imperial.%20Please%20share%20the%20complete%20project%20images%20and%20details." target="_blank" rel="noopener noreferrer" aria-label="Enquire about Kumar Park Imperial">
+        <img src="campaign-1.png" alt="Kumar Park Imperial campaign 1" loading="lazy">
+        <span class="promo-eye-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <path d="M12 5C7 5 2.73 8.11 1 12c1.73 3.89 6 7 11 7s9.27-3.11 11-7c-1.73-3.89-6-7-11-7zm0 12a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-2.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/>
+          </svg>
+        </span>
+      </a>
+      <div class="promo-caption">
+        <h3>Discover Future Living</h3>
+        <p>A glimpse of thoughtfully imagined 3 BHK living.</p>
+      </div>
+    </article>
 
-    <div class="section-heading">
-      <p class="eyebrow">YOUR IMPERIAL JOURNEY BEGINS</p>
-      <h2>Register Your <em>Interest</em></h2>
-      <p>Share your details and our team will connect with you.</p>
-    </div>
+    <article class="promo-card">
+      <a class="promo-image-link" href="https://wa.me/919029511365?text=Hello%2C%20I%20am%20interested%20in%20Kumar%20Park%20Imperial.%20Please%20share%20the%20complete%20project%20images%20and%20details." target="_blank" rel="noopener noreferrer" aria-label="Enquire about Kumar Park Imperial">
+        <img src="campaign-2.png" alt="Kumar Park Imperial campaign 2" loading="lazy">
+        <span class="promo-eye-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <path d="M12 5C7 5 2.73 8.11 1 12c1.73 3.89 6 7 11 7s9.27-3.11 11-7c-1.73-3.89-6-7-11-7zm0 12a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-2.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/>
+          </svg>
+        </span>
+      </a>
+      <div class="promo-caption">
+        <h3>A New Address of Life</h3>
+        <p>Discover the lifestyle vision at Hadapsar.</p>
+      </div>
+    </article>
 
-    <form id="enquiryForm" class="lead-form">
+    <article class="promo-card">
+      <a class="promo-image-link" href="https://wa.me/919029511365?text=Hello%2C%20I%20am%20interested%20in%20Kumar%20Park%20Imperial.%20Please%20share%20the%20complete%20project%20images%20and%20details." target="_blank" rel="noopener noreferrer" aria-label="Enquire about Kumar Park Imperial">
+        <img src="campaign-3.png" alt="Kumar Park Imperial campaign 3" loading="lazy">
+        <span class="promo-eye-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <path d="M12 5C7 5 2.73 8.11 1 12c1.73 3.89 6 7 11 7s9.27-3.11 11-7c-1.73-3.89-6-7-11-7zm0 12a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-2.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/>
+          </svg>
+        </span>
+      </a>
+      <div class="promo-caption">
+        <h3>Designed Around You</h3>
+        <p>Spaces envisioned for contemporary living.</p>
+      </div>
+    </article>
 
-      <input name="name" type="text"
-             placeholder="Your Full Name"
-             autocomplete="name" required>
+    <article class="promo-card">
+      <a class="promo-image-link" href="https://wa.me/919029511365?text=Hello%2C%20I%20am%20interested%20in%20Kumar%20Park%20Imperial.%20Please%20share%20the%20complete%20project%20images%20and%20details." target="_blank" rel="noopener noreferrer" aria-label="Enquire about Kumar Park Imperial">
+        <img src="campaign-4.png" alt="Kumar Park Imperial campaign 4" loading="lazy">
+        <span class="promo-eye-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <path d="M12 5C7 5 2.73 8.11 1 12c1.73 3.89 6 7 11 7s9.27-3.11 11-7c-1.73-3.89-6-7-11-7zm0 12a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-2.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0-5z"/>
+          </svg>
+        </span>
+      </a>
+      <div class="promo-caption">
+        <h3>Life Along the Skyline</h3>
+        <p>A fresh perspective on elevated living.</p>
+      </div>
+    </article>
 
-      <input name="mobile" type="tel"
-             placeholder="+91 Mobile Number"
-             autocomplete="tel"
-             pattern="[0-9+\-\s]{10,15}" required>
+    <article class="promo-card">
+      <a class="promo-image-link" href="https://wa.me/919029511365?text=Hello%2C%20I%20am%20interested%20in%20Kumar%20Park%20Imperial.%20Please%20share%20the%20complete%20project%20images%20and%20details." target="_blank" rel="noopener noreferrer" aria-label="Enquire about Kumar Park Imperial">
+        <img src="campaign-5.png" alt="Kumar Park Imperial campaign 5" loading="lazy">
+        <span class="promo-eye-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <path d="M12 5C7 5 2.73 8.11 1 12c1.73 3.89 6 7 11 7s9.27-3.11 11-7c-1.73-3.89-6-7-11-7zm0 12a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-2.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0-5z"/>
+          </svg>
+        </span>
+      </a>
+      <div class="promo-caption">
+        <h3>Your Future, Your Address</h3>
+        <p>Explore the Kumar Park Imperial campaign.</p>
+      </div>
+    </article>
 
-      <input name="email" type="email"
-             placeholder="Email Address"
-             autocomplete="email" required>
-<label class="human-check">
-  <input type="checkbox" name="human" required
-         oninvalid="this.setCustomValidity('Please tick the box to confirm you are not a robot.')"
-         onchange="this.setCustomValidity('')">
-  <span>I'm not a robot</span>
-</label>
-      <button class="gold-button" type="submit">Submit Enquiry</button>
+    <article class="promo-card">
+      <a class="promo-image-link" href="https://wa.me/919029511365?text=Hello%2C%20I%20am%20interested%20in%20Kumar%20Park%20Imperial.%20Please%20share%20the%20complete%20project%20images%20and%20details." target="_blank" rel="noopener noreferrer" aria-label="Enquire about Kumar Park Imperial">
+        <img src="campaign-6.png" alt="Kumar Park Imperial campaign 6" loading="lazy">
+        <span class="promo-eye-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <path d="M12 5C7 5 2.73 8.11 1 12c1.73 3.89 6 7 11 7s9.27-3.11 11-7c-1.73-3.89-6-7-11-7zm0 12a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-2.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0-5z"/>
+          </svg>
+        </span>
+      </a>
+      <div class="promo-caption">
+        <h3>A Life Well Designed</h3>
+        <p>Discover future living at Kumar Park Imperial.</p>
+      </div>
+    </article>
 
-    </form>
+  </div>
+</section>
 
-    <p class="form-note">
-      Your details will be used to respond to your enquiry.
+<section class="section residences" id="residences">
+  <div class="residence-photo-wrap">
+    <video
+      class="residence-video"
+      src="residences-video.mp4"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="auto"
+      aria-label="Kumar Park Imperial 3 BHK residence walkthrough">
+    </video>
+  </div>
+
+  <div class="residence-copy">
+    <p class="eyebrow">YOUR IMPERIAL ADDRESS</p>
+    <h2>3 BHK <em>Residences</em></h2>
+
+    <p>
+      Discover the upcoming residential offering at Kumar Park Imperial, Hadapsar, Pune.
     </p>
 
-  </section>
+    <a class="gold-button" href="https://wa.me/919029511365?text=Hello%2C%20I%20am%20interested%20in%20Kumar%20Park%20Imperial.%20Please%20share%20the%20project%20details." target="_blank" rel="noopener noreferrer">Enquire Now</a>
 
-  <!-- QR + DISCLAIMER BAND -->
-  <section class="qr-band" id="qrInfo">
-    <div class="qr-band-inner">
+    <p class="disclaimer">
+      Project specifications and availability are subject to official confirmation.
+    </p>
+  </div>
+</section>
 
-      <img class="qr-band-img" src="qr-code.jpeg" alt="Scan QR code" loading="lazy">
+<section class="section location" id="location">
+  <div class="location-copy">
+    <p class="eyebrow">A CONNECTED ADDRESS</p>
+    <h2>Located in <em>Hadapsar, Pune</em></h2>
 
-      <div class="qr-band-text">
-        <p class="qr-band-title">DISCLAIMER</p>
+    <p>
+      Kumar Park Imperial by Kumar World, Hadapsar, Pune, Maharashtra.
+    </p>
 
-        <p>This project is RERA registered. The information provided on this website is intended exclusively for informational purposes and should not be construed as an offer of services.</p>
+    <a class="gold-button"
+       href="https://maps.app.goo.gl/XHXNWGJePBKnvXeT9?g_st=iw"
+       target="_blank" rel="noopener noreferrer">
+      Explore on Google Maps
+    </a>
+  </div>
 
-        <p>Kumar Park Imperial by Kumar World. Channel Partner RERA Number: A52100000378.<br>
-        Project RERA PR1261012600792</p>
+  <div class="map-frame">
+    <iframe
+      src="https://maps.google.com/maps?q=Hadapsar%2C%20Pune&t=&z=13&ie=UTF8&iwloc=&output=embed"
+      title="Hadapsar Pune map"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
 
-        <p>The pricing information presented on this website is subject to alteration without advance notification, and the availability of properties cannot be guaranteed.</p>
+<section class="section contact" id="contact">
+  <div class="section-heading">
+    <p class="eyebrow">YOUR IMPERIAL JOURNEY BEGINS</p>
+    <h2>Register Your <em>Interest</em></h2>
+    <p>Share your details and our team will connect with you.</p>
+  </div>
 
-        <p>The images showcased on this website are for representational purposes only and may not accurately reflect the actual properties.</p>
+  <form id="enquiryForm" class="lead-form">
+    <input name="name" type="text"
+           placeholder="Your Full Name"
+           autocomplete="name" required>
 
-        <p>We may share your data with Real Estate Regulatory Authority (RERA) registered developers for further processing as necessary. Additionally, we may send updates and information to the mobile number or email address registered with us.</p>
+    <input name="mobile" type="tel"
+           placeholder="+91 Mobile Number"
+           autocomplete="tel"
+           pattern="[0-9+\-\s]{10,15}" required>
 
-        <p>All rights reserved. The content, design, and information on this website are protected by copyright and other intellectual property rights. Any unauthorized use or reproduction of the content may violate applicable laws.</p>
+    <input name="email" type="email"
+           placeholder="Email Address"
+           autocomplete="email" required>
 
-        <p>For accurate and up-to-date information regarding services, pricing, availability, and any other details, please contact us directly through the contact information provided on this website.</p>
+    <label class="human-check">
+      <input type="checkbox" name="human" required
+             oninvalid="this.setCustomValidity('Please tick the box to confirm you are not a robot.')"
+             onchange="this.setCustomValidity('')">
+      <span>I'm not a robot</span>
+    </label>
 
-        <p>Thank you for visiting our website.</p>
+    <button class="gold-button" type="submit">Submit Enquiry</button>
+  </form>
 
-        <p>© 2026 Kumar World. All rights reserved.</p>
-      </div>
+  <p class="form-note">
+    Your details will be used to respond to your enquiry.
+  </p>
+</section>
 
-    </div>
-  </section>
+<section class="qr-band" id="qrInfo">
+  <div class="qr-band-inner">
+    <img class="qr-band-img" src="qr-code.jpeg" alt="Scan QR code" loading="lazy">
+    
+<div class="qr-band-text">
+  <p class="qr-band-title">DISCLAIMER</p>
+  <p class="qr-disclaimer">This project is RERA registered. The information provided on this website is intended exclusively for informational purposes and should not be construed as an offer of services. Kumar Park Imperial by Kumar World. Channel Partner RERA Number: A52100000378. Project RERA PR1261012600792. The pricing information presented on this website is subject to alteration without advance notification, and the availability of properties cannot be guaranteed. The images showcased on this website are for representational purposes only and may not accurately reflect the actual properties. We may share your data with Real Estate Regulatory Authority (RERA) registered developers for further processing as necessary. Additionally, we may send updates and information to the mobile number or email address registered with us. All rights reserved. The content, design, and information on this website are protected by copyright and other intellectual property rights. Any unauthorized use or reproduction of the content may violate applicable laws. For accurate and up-to-date information regarding services, pricing, availability, and any other details, please contact us directly through the contact information provided on this website. Thank you for visiting our website. © 2026 Kumar World. All rights reserved.</p>
+</div>
+
+  </div>
+</section>
 
 </main>
 
-<!-- FOOTER -->
 <footer class="site-footer">
-
   <div class="footer-brand">
     <img id="footerLogo" src="kumar-logo-tight.png" alt="Kumar World logo">
     <span class="brand-separator"></span>
@@ -981,17 +922,12 @@
   <p class="copyright">
     © <span id="year"></span> Kumar Park Imperial. All Rights Reserved.
   </p>
-
 </footer>
 
 </div>
 
-<!-- ==========================================
-     FLOATING BUTTONS: CALL / WHATSAPP / CAB
-========================================== -->
 <div class="fab-stack">
 
-  <!-- CALL -->
   <a id="callFloat" class="float-button call"
      href="tel:9029511365"
      data-label="Call us"
@@ -1002,7 +938,6 @@
     </svg>
   </a>
 
-  <!-- WHATSAPP -->
   <a id="whatsappFloat" class="float-button whatsapp"
      href="https://wa.me/919029511365?text=Hello%2C%20I%20am%20interested%20in%20Kumar%20Park%20Imperial."
      target="_blank" rel="noopener noreferrer"
@@ -1010,11 +945,10 @@
      aria-label="WhatsApp Kumar World"
      title="WhatsApp">
     <svg viewBox="0 0 24 24" aria-hidden="true">
-      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
     </svg>
   </a>
 
-  <!-- CAB BOOKING -->
   <a id="cabFloat" class="float-button cab"
      href="https://wa.me/919029511365?text=Hello%2C%20I%20want%20to%20book%20a%20cab%20for%20visiting%20Kumar%20Park%20Imperial."
      target="_blank" rel="noopener noreferrer"
@@ -1025,12 +959,9 @@
       <path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/>
     </svg>
   </a>
-
 </div>
 
-<!-- LEAD POPUP -->
 <div class="popup-overlay" id="leadPopup" aria-hidden="true">
-
   <div class="popup-box" role="dialog" aria-modal="true"
        aria-labelledby="popupTitle">
 
@@ -1042,7 +973,6 @@
     <p>Register your interest for exclusive project updates.</p>
 
     <form id="popupForm" class="lead-form">
-
       <input name="name" type="text"
              placeholder="Your Name" autocomplete="name" required>
 
@@ -1051,24 +981,125 @@
              pattern="[0-9+\-\s]{10,15}" required>
 
       <input name="email" type="email"
-             placeholder="Email Address" autocomplete="email" required>
-<label class="human-check">
-  <input type="checkbox" name="human" required
-         oninvalid="this.setCustomValidity('Please tick the box to confirm you are not a robot.')"
-         onchange="this.setCustomValidity('')">
-  <span>I'm not a robot</span>
-</label>
-      <button class="gold-button" type="submit">Submit Details</button>
+             placeholder="Email Address"
+             autocomplete="email" required>
 
+      <label class="human-check">
+        <input type="checkbox" name="human" required
+               oninvalid="this.setCustomValidity('Please tick the box to confirm you are not a robot.')"
+               onchange="this.setCustomValidity('')">
+        <span>I'm not a robot</span>
+      </label>
+
+      <button class="gold-button" type="submit">Submit Details</button>
     </form>
 
     <small>We respect your privacy.</small>
-
   </div>
 </div>
 
-<!-- JAVASCRIPT -->
 <script src="script.js"></script>
+
+<!-- OFFICIAL WEBSITE URL NAVIGATION -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const navigation = document.getElementById("navigation");
+    const menuToggle = document.getElementById("menuToggle");
+
+    // Sections that use the Official Website URL format
+    const validSections = [
+        "home",
+        "overview",
+        "gallery",
+        "residences",
+        "location"
+    ];
+
+    // Convert a section name into its official website URL
+    function updateOfficialURL(sectionId) {
+        history.replaceState(
+            null,
+            "",
+            window.location.pathname +
+            window.location.search +
+            "#" + sectionId + "-official-website"
+        );
+    }
+
+    // Scroll to the correct section
+    function openSection(sectionId, smooth = true) {
+        const targetSection = document.getElementById(sectionId);
+
+        if (!targetSection) return;
+
+        targetSection.scrollIntoView({
+            behavior: smooth ? "smooth" : "auto",
+            block: "start"
+        });
+    }
+
+    // Handle navigation and logo clicks
+    const navLinks = document.querySelectorAll(
+        '#navigation a[href^="#"], .site-header .brand[href^="#"]'
+    );
+
+    navLinks.forEach(function (link) {
+
+        link.addEventListener("click", function (event) {
+
+            const targetId = link.getAttribute("href").substring(1);
+
+            // Logo click should open Home
+            const actualTargetId =
+                targetId === "official-website" ? "home" : targetId;
+
+            // Only handle the five main sections
+            if (!validSections.includes(actualTargetId)) return;
+
+            event.preventDefault();
+
+            openSection(actualTargetId, true);
+
+            updateOfficialURL(actualTargetId);
+
+            // Close mobile menu after selecting a section
+            if (navigation) {
+                navigation.classList.remove("active");
+            }
+
+            if (menuToggle) {
+                menuToggle.setAttribute("aria-expanded", "false");
+            }
+
+        });
+
+    });
+
+    // Support direct URL opening and page refresh
+    function openSectionFromURL() {
+
+        const currentHash = window.location.hash;
+
+        const match = currentHash.match(
+            /^#(home|overview|gallery|residences|location)-official-website$/
+        );
+
+        if (match) {
+            const sectionId = match[1];
+
+            // Wait briefly for page layout and other scripts
+            setTimeout(function () {
+                openSection(sectionId, false);
+            }, 150);
+        }
+    }
+
+    // Open the correct section if the page loads with an official URL
+    openSectionFromURL();
+
+});
+</script>
 
 </body>
 </html>

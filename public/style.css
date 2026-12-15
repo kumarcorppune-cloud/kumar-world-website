@@ -6240,3 +6240,67 @@ body.popup-open {
   cursor: pointer !important;
   flex: none !important;
 }
+.disclaimer-text p {
+  font-size: 11px;
+  line-height: 1.4;
+  margin-top: 0;
+  margin-bottom: 5px;
+}
+
+/* DISCLAIMER TEXT SIZE AND SPACING */
+.qr-band-text p:not(.qr-band-title) {
+  font-size: 10px !important;
+  line-height: 1.35 !important;
+  margin-top: 0 !important;
+  margin-bottom: 4px !important;
+}
+
+/* PERMANENTLY BLURRED CLICKABLE GALLERY IMAGES */
+.promo-image-link {
+  display: block;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.promo-image-link img {
+  filter: blur(8px) !important;
+  transform: scale(1.08);
+  transition: none !important;
+  pointer-events: none;
+}
+
+.promo-image-link:hover img {
+  filter: blur(8px) !important;
+  transform: scale(1.08);
+}
+
+/* CENTERED WHITE EYE ICON ON BLURRED GALLERY IMAGES */
+
+.promo-image-link {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.promo-eye-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.promo-eye-icon svg {
+  width: 26px;
+  height: 26px;
+  fill: #ffffff;
+  display: block;
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.65));
+}
