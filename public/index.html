@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#3b0d18">
 
 <title>Kumar Park Imperial | Official Website | Kumar World</title>
-<meta name="description" content="Kumar Park Imperial by Kumar World, Hadapsar, Pune. Premium 3 BHK residences, 1129 - 1345 Sq.Ft. carpet area, starting at ₹1.60 Cr all-inclusive.">
+<meta name="description" content="Kumar Park Imperial by Kumar World, Hadapsar, Pune. Premium 3 BHK and 3.5 BHK residences, 1114 - 1345 Sq.Ft. carpet area, starting at ₹1.60 Cr all-inclusive.">
 
 <link rel="icon" type="image/png" href="kumar-logo-tight.png">
 <link rel="stylesheet" href="style.css">
@@ -17,581 +17,573 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-  .overview-copy p.overview-area {
-    font-size: 22px !important;
-    line-height: 1.6 !important;
-    color: #4b101d !important;
-    margin-bottom: 18px !important;
-  }
+.overview-copy p.overview-area {
+  font-size: 22px !important;
+  line-height: 1.6 !important;
+  color: #4b101d !important;
+  margin-bottom: 18px !important;
+}
+.overview-copy p.overview-area strong {
+  font-size: 26px !important;
+  font-weight: 700 !important;
+  color: #4b101d !important;
+}
+.overview-copy p.overview-price {
+  font-size: 22px !important;
+  line-height: 1.3 !important;
+  color: #4b101d !important;
+  margin: 18px 0 22px !important;
+  padding: 18px 24px !important;
+  border-left: 4px solid #c9a45c !important;
+  background: rgba(201, 164, 92, 0.14) !important;
+}
+.overview-copy p.overview-price strong {
+  font-family: "Cormorant Garamond", serif !important;
+  font-size: 48px !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  color: #4b101d !important;
+  margin: 0 6px !important;
+}
+.overview-copy ul.overview-points {
+  list-style: none !important;
+  margin: 0 0 28px !important;
+  padding: 0 !important;
+  display: grid !important;
+  gap: 14px !important;
+}
+.overview-copy ul.overview-points li {
+  list-style: none !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 14px !important;
+  font-family: "Montserrat", sans-serif !important;
+  font-size: 19px !important;
+  font-weight: 500 !important;
+  color: #4b101d !important;
+}
+.overview-copy ul.overview-points li::marker {
+  content: "" !important;
+  font-size: 0 !important;
+}
+.overview-copy ul.overview-points li span {
+  color: #c9a45c !important;
+  font-size: 15px !important;
+}
 
-  .overview-copy p.overview-area strong {
-    font-size: 26px !important;
-    font-weight: 700 !important;
-    color: #4b101d !important;
-  }
+.navigation { gap: 30px !important; }
+.navigation a {
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  letter-spacing: 1.2px !important;
+}
+.navigation .nav-cta {
+  padding: 16px 24px !important;
+  font-size: 14px !important;
+}
 
-  .overview-copy p.overview-price {
-    font-size: 22px !important;
-    line-height: 1.3 !important;
-    color: #4b101d !important;
-    margin: 18px 0 22px !important;
-    padding: 18px 24px !important;
-    border-left: 4px solid #c9a45c !important;
-    background: rgba(201, 164, 92, 0.14) !important;
-  }
+.site-header {
+  height: 105px !important;
+  min-height: 105px !important;
+}
+.site-header .brand {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+}
+#headerLogo {
+  width: auto !important;
+  height: 78px !important;
+  max-width: none !important;
+  margin: 0 !important;
+  display: block !important;
+}
+.site-header .brand-separator {
+  display: block !important;
+  width: 2px !important;
+  height: 50px !important;
+  margin: 0 !important;
+  background: #c9a45c !important;
+}
+.site-header .brand-project {
+  font-size: 22px !important;
+  line-height: 1.1 !important;
+}
 
-  .overview-copy p.overview-price strong {
-    font-family: "Cormorant Garamond", serif !important;
-    font-size: 48px !important;
-    font-weight: 700 !important;
-    line-height: 1 !important;
-    color: #4b101d !important;
-    margin: 0 6px !important;
-  }
+.site-footer {
+  min-height: 90px !important;
+  padding-top: 10px !important;
+  padding-bottom: 10px !important;
+  padding-right: 95px !important;
+}
+.site-footer .footer-brand {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+}
+#footerLogo {
+  width: auto !important;
+  height: 62px !important;
+  max-width: none !important;
+  margin: 0 !important;
+  display: block !important;
+}
+.site-footer .brand-separator {
+  display: block !important;
+  width: 2px !important;
+  height: 46px !important;
+  margin: 0 !important;
+  background: #c9a45c !important;
+}
+.site-footer .brand-project {
+  font-family: "Cormorant Garamond", serif !important;
+  font-size: 19px !important;
+  font-weight: 600 !important;
+  line-height: 1.1 !important;
+  letter-spacing: 1.5px !important;
+  color: #4b101d !important;
+}
+.site-footer > p,
+.site-footer .copyright {
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.3px !important;
+  color: #4b101d !important;
+}
 
-  .overview-copy ul.overview-points {
-    list-style: none !important;
-    margin: 0 0 28px !important;
-    padding: 0 !important;
-    display: grid !important;
-    gap: 14px !important;
-  }
+.fab-stack a.float-button {
+  position: fixed !important;
+  right: 22px !important;
+  left: auto !important;
+  width: 56px !important;
+  height: 56px !important;
+  border-radius: 50% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  font-size: 0 !important;
+  color: transparent !important;
+  text-decoration: none !important;
+  border: 2px solid rgba(255, 255, 255, 0.9) !important;
+  box-shadow: 0 8px 22px rgba(41, 8, 16, 0.35),
+              0 2px 6px rgba(0, 0, 0, 0.2) !important;
+  transition: transform .3s ease, box-shadow .3s ease !important;
+  z-index: 500 !important;
+}
+#callFloat, #whatsappFloat, #cabFloat { animation: none !important; }
+.fab-stack a.float-button svg {
+  width: 28px;
+  height: 28px;
+  display: block;
+}
+#callFloat {
+  top: calc(50% - 96px) !important;
+  bottom: auto !important;
+  background: #1e9e4a !important;
+}
+#callFloat svg { fill: #ffffff; }
+#whatsappFloat {
+  top: calc(50% - 28px) !important;
+  bottom: auto !important;
+  background: #25d366 !important;
+}
+#whatsappFloat svg {
+  fill: #ffffff;
+  width: 30px;
+  height: 30px;
+}
+#cabFloat {
+  top: calc(50% + 40px) !important;
+  bottom: auto !important;
+  background: #c9a45c !important;
+}
+#cabFloat svg { fill: #4b101d; }
 
-  .overview-copy ul.overview-points li {
-    list-style: none !important;
-    display: flex !important;
-    align-items: center !important;
-    gap: 14px !important;
-    font-family: "Montserrat", sans-serif !important;
-    font-size: 19px !important;
-    font-weight: 500 !important;
-    color: #4b101d !important;
-  }
+.fab-stack a.float-button:hover,
+.fab-stack a.float-button.kpi-float-hover {
+  transform: translateY(-3px) scale(1.08) !important;
+  box-shadow: 0 12px 28px rgba(41, 8, 16, 0.45) !important;
+}
+.fab-stack a.float-button::before {
+  content: attr(data-label);
+  position: absolute;
+  right: 68px;
+  top: 50%;
+  transform: translateY(-50%) translateX(8px);
+  background: #290810;
+  color: #ead6a3;
+  font: 600 11px/1 "Montserrat", Arial, sans-serif;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  padding: 9px 13px;
+  border-radius: 3px;
+  border: 1px solid #c9a45c;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .25s ease, transform .25s ease;
+}
+.fab-stack a.float-button:hover::before {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+.fab-stack a.float-button::after {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: 50%;
+  border: 2px solid currentColor;
+  opacity: 0;
+  pointer-events: none;
+  animation: fabRing 2.8s ease-out infinite;
+}
+#callFloat::after { color: #1e9e4a; }
+#whatsappFloat::after { color: #25d366; animation-delay: .9s; }
+#cabFloat::after { color: #c9a45c; animation-delay: 1.8s; }
+@keyframes fabRing {
+  0% { transform: scale(1); opacity: .55; }
+  70%, 100% { transform: scale(1.5); opacity: 0; }
+}
 
-  .overview-copy ul.overview-points li::marker {
-    content: "" !important;
-    font-size: 0 !important;
+@media (min-width: 901px) {
+  .hero {
+    height: calc(100vh - 195px) !important;
+    height: calc(100dvh - 195px) !important;
+    min-height: 480px !important;
   }
-
-  .overview-copy ul.overview-points li span {
-    color: #c9a45c !important;
-    font-size: 15px !important;
-  }
-
-  .navigation {
-    gap: 30px !important;
-  }
-
-  .navigation a {
-    font-size: 14px !important;
-    font-weight: 600 !important;
-    letter-spacing: 1.2px !important;
-  }
-
-  .navigation .nav-cta {
-    padding: 16px 24px !important;
-    font-size: 14px !important;
-  }
-
+  .menu-toggle { display: none !important; }
+}
+@media (max-width: 1200px) {
+  .navigation { gap: 20px !important; }
+  .navigation a, .navigation .nav-cta { font-size: 12px !important; }
+  .navigation .nav-cta { padding: 13px 18px !important; }
+}
+@media (max-width: 900px) {
   .site-header {
-    height: 105px !important;
-    min-height: 105px !important;
+    position: relative !important;
+    z-index: 300 !important;
+    height: 80px !important;
+    min-height: 80px !important;
   }
-
-  .site-header .brand {
+  .menu-toggle {
     display: flex !important;
-    align-items: center !important;
-    gap: 12px !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    gap: 6px !important;
+    padding: 10px !important;
+    background: none !important;
+    border: 0 !important;
+    cursor: pointer !important;
   }
-
-  #headerLogo {
-    width: auto !important;
-    height: 78px !important;
-    max-width: none !important;
-    margin: 0 !important;
+  .menu-toggle span {
     display: block !important;
+    width: 26px !important;
+    height: 2px !important;
+    background: #4b101d !important;
   }
-
-  .site-header .brand-separator {
-    display: block !important;
-    width: 2px !important;
-    height: 50px !important;
-    margin: 0 !important;
-    background: #c9a45c !important;
+  .navigation {
+    display: none !important;
+    position: absolute !important;
+    top: 100% !important;
+    left: 0 !important;
+    width: 100% !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0 !important;
+    padding: 8px 6% 22px !important;
+    background: #ffffff !important;
+    border-bottom: 2px solid #c9a45c !important;
+    box-shadow: 0 14px 24px rgba(59, 10, 24, 0.18) !important;
   }
-
-  .site-header .brand-project {
-    font-size: 22px !important;
-    line-height: 1.1 !important;
-  }
-
-  .site-footer {
-    min-height: 90px !important;
-    padding-top: 10px !important;
-    padding-bottom: 10px !important;
-    padding-right: 95px !important;
-  }
-
-  .site-footer .footer-brand {
-    display: flex !important;
-    align-items: center !important;
-    gap: 12px !important;
-  }
-
-  #footerLogo {
-    width: auto !important;
-    height: 62px !important;
-    max-width: none !important;
-    margin: 0 !important;
-    display: block !important;
-  }
-
-  .site-footer .brand-separator {
-    display: block !important;
-    width: 2px !important;
-    height: 46px !important;
-    margin: 0 !important;
-    background: #c9a45c !important;
-  }
-
-  .site-footer .brand-project {
-    font-family: "Cormorant Garamond", serif !important;
-    font-size: 19px !important;
-    font-weight: 600 !important;
-    line-height: 1.1 !important;
-    letter-spacing: 1.5px !important;
-    color: #4b101d !important;
-  }
-
-  .site-footer > p,
-  .site-footer .copyright {
+  .navigation.active { display: flex !important; }
+  .navigation a {
+    padding: 15px 4px !important;
     font-size: 14px !important;
-    font-weight: 500 !important;
-    letter-spacing: 0.3px !important;
-    color: #4b101d !important;
+    text-align: center !important;
+    border-bottom: 1px solid rgba(75, 16, 29, 0.15) !important;
   }
-
-  .fab-stack a.float-button {
-    position: fixed !important;
-    right: 22px !important;
-    left: auto !important;
-    width: 56px !important;
-    height: 56px !important;
-    border-radius: 50% !important;
+  .navigation .nav-cta {
+    margin-top: 12px !important;
+    padding: 15px 20px !important;
+    text-align: center !important;
+    border-bottom: 0 !important;
+  }
+  #headerLogo { height: 54px !important; }
+  .site-header .brand-separator { height: 36px !important; }
+  .site-header .brand-project { font-size: 15px !important; }
+  #footerLogo { height: 50px !important; }
+  .site-footer .brand-separator { height: 36px !important; }
+  .site-footer .brand-project { font-size: 15px !important; }
+  .site-footer {
     display: flex !important;
+    flex-direction: column !important;
     align-items: center !important;
     justify-content: center !important;
-    padding: 0 !important;
-    font-size: 0 !important;
-    color: transparent !important;
-    text-decoration: none !important;
-    border: 2px solid rgba(255, 255, 255, 0.9) !important;
-    box-shadow: 0 8px 22px rgba(41, 8, 16, 0.35),
-                0 2px 6px rgba(0, 0, 0, 0.2) !important;
-    transition: transform .3s ease, box-shadow .3s ease !important;
-    z-index: 500 !important;
-  }
-
-  #callFloat,
-  #whatsappFloat,
-  #cabFloat {
-    animation: none !important;
-  }
-
-  .fab-stack a.float-button svg {
-    width: 28px;
-    height: 28px;
-    display: block;
-  }
-
-  #callFloat {
-    top: calc(50% - 96px) !important;
-    bottom: auto !important;
-    background: #1e9e4a !important;
-  }
-
-  #callFloat svg {
-    fill: #ffffff;
-  }
-
-  #whatsappFloat {
-    top: calc(50% - 28px) !important;
-    bottom: auto !important;
-    background: #25d366 !important;
-  }
-
-  #whatsappFloat svg {
-    fill: #ffffff;
-    width: 30px;
-    height: 30px;
-  }
-
-  #cabFloat {
-    top: calc(50% + 40px) !important;
-    bottom: auto !important;
-    background: #c9a45c !important;
-  }
-
-  #cabFloat svg {
-    fill: #4b101d;
-  }
-
-  .fab-stack a.float-button:hover,
-  .fab-stack a.float-button.kpi-float-hover {
-    transform: translateY(-3px) scale(1.08) !important;
-    box-shadow: 0 12px 28px rgba(41, 8, 16, 0.45) !important;
-  }
-
-  .fab-stack a.float-button::before {
-    content: attr(data-label);
-    position: absolute;
-    right: 68px;
-    top: 50%;
-    transform: translateY(-50%) translateX(8px);
-    background: #290810;
-    color: #ead6a3;
-    font: 600 11px/1 "Montserrat", Arial, sans-serif;
-    letter-spacing: 1.2px;
-    text-transform: uppercase;
-    white-space: nowrap;
-    padding: 9px 13px;
-    border-radius: 3px;
-    border: 1px solid #c9a45c;
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity .25s ease, transform .25s ease;
-  }
-
-  .fab-stack a.float-button:hover::before {
-    opacity: 1;
-    transform: translateY(-50%) translateX(0);
-  }
-
-  .fab-stack a.float-button::after {
-    content: "";
-    position: absolute;
-    inset: -2px;
-    border-radius: 50%;
-    border: 2px solid currentColor;
-    opacity: 0;
-    pointer-events: none;
-    animation: fabRing 2.8s ease-out infinite;
-  }
-
-  #callFloat::after     { color: #1e9e4a; }
-  #whatsappFloat::after { color: #25d366; animation-delay: .9s; }
-  #cabFloat::after      { color: #c9a45c; animation-delay: 1.8s; }
-
-  @keyframes fabRing {
-    0%        { transform: scale(1);   opacity: .55; }
-    70%, 100% { transform: scale(1.5); opacity: 0; }
-  }
-
-  @media (min-width: 901px) {
-    .hero {
-      height: calc(100vh - 195px) !important;
-      height: calc(100dvh - 195px) !important;
-      min-height: 480px !important;
-    }
-
-    .menu-toggle {
-      display: none !important;
-    }
-  }
-
-  @media (max-width: 1200px) {
-    .navigation {
-      gap: 20px !important;
-    }
-
-    .navigation a,
-    .navigation .nav-cta {
-      font-size: 12px !important;
-    }
-
-    .navigation .nav-cta {
-      padding: 13px 18px !important;
-    }
-  }
-
-  @media (max-width: 900px) {
-    .site-header {
-      position: relative !important;
-      z-index: 300 !important;
-      height: 80px !important;
-      min-height: 80px !important;
-    }
-
-    .menu-toggle {
-      display: flex !important;
-      flex-direction: column !important;
-      justify-content: center !important;
-      gap: 6px !important;
-      padding: 10px !important;
-      background: none !important;
-      border: 0 !important;
-      cursor: pointer !important;
-    }
-
-    .menu-toggle span {
-      display: block !important;
-      width: 26px !important;
-      height: 2px !important;
-      background: #4b101d !important;
-    }
-
-    .navigation {
-      display: none !important;
-      position: absolute !important;
-      top: 100% !important;
-      left: 0 !important;
-      width: 100% !important;
-      flex-direction: column !important;
-      align-items: stretch !important;
-      gap: 0 !important;
-      padding: 8px 6% 22px !important;
-      background: #ffffff !important;
-      border-bottom: 2px solid #c9a45c !important;
-      box-shadow: 0 14px 24px rgba(59, 10, 24, 0.18) !important;
-    }
-
-    .navigation.active {
-      display: flex !important;
-    }
-
-    .navigation a {
-      padding: 15px 4px !important;
-      font-size: 14px !important;
-      text-align: center !important;
-      border-bottom: 1px solid rgba(75, 16, 29, 0.15) !important;
-    }
-
-    .navigation .nav-cta {
-      margin-top: 12px !important;
-      padding: 15px 20px !important;
-      text-align: center !important;
-      border-bottom: 0 !important;
-    }
-
-    #headerLogo {
-      height: 54px !important;
-    }
-
-    .site-header .brand-separator {
-      height: 36px !important;
-    }
-
-    .site-header .brand-project {
-      font-size: 15px !important;
-    }
-
-    #footerLogo {
-      height: 50px !important;
-    }
-
-    .site-footer .brand-separator {
-      height: 36px !important;
-    }
-
-    .site-footer .brand-project {
-      font-size: 15px !important;
-    }
-
-    .site-footer {
-      display: flex !important;
-      flex-direction: column !important;
-      align-items: center !important;
-      justify-content: center !important;
-      text-align: center !important;
-      gap: 8px !important;
-      height: auto !important;
-      min-height: 0 !important;
-      padding: 14px 5% 16px !important;
-    }
-
-    .site-footer .footer-brand {
-      width: 100% !important;
-      justify-content: center !important;
-      justify-self: center !important;
-      gap: 10px !important;
-    }
-
-    .site-footer > p,
-    .site-footer .copyright {
-      width: 100% !important;
-      margin: 0 !important;
-      text-align: center !important;
-      justify-self: center !important;
-      font-size: 12px !important;
-      line-height: 1.5 !important;
-    }
-
-    .fab-stack a.float-button {
-      right: 14px !important;
-      width: 50px !important;
-      height: 50px !important;
-    }
-
-    .fab-stack a.float-button svg {
-      width: 24px;
-      height: 24px;
-    }
-
-    #whatsappFloat svg {
-      width: 26px;
-      height: 26px;
-    }
-
-    .fab-stack a.float-button::before {
-      display: none;
-    }
-
-    #callFloat {
-      top: calc(50% - 87px) !important;
-      bottom: auto !important;
-    }
-
-    #whatsappFloat {
-      top: calc(50% - 25px) !important;
-      bottom: auto !important;
-    }
-
-    #cabFloat {
-      top: calc(50% + 37px) !important;
-      bottom: auto !important;
-    }
-  }
-
-  @media (max-width: 760px) {
-    .overview-copy p.overview-area { font-size: 18px !important; }
-    .overview-copy p.overview-area strong { font-size: 21px !important; }
-    .overview-copy p.overview-price { font-size: 18px !important; }
-    .overview-copy p.overview-price strong { font-size: 38px !important; }
-    .overview-copy ul.overview-points li { font-size: 16px !important; }
-  }
-
-  .residences {
-    display: grid !important;
-    grid-template-columns: minmax(0, 1.6fr) minmax(0, .9fr) !important;
-    gap: 50px !important;
-    align-items: center !important;
-    padding: 90px 4% !important;
-    overflow: hidden !important;
-  }
-
-  .residence-photo-wrap {
-    width: 100% !important;
-    min-width: 0 !important;
-  }
-
-  .residence-video {
-    display: block !important;
-    width: 100% !important;
-    max-width: 100% !important;
+    text-align: center !important;
+    gap: 8px !important;
     height: auto !important;
-    aspect-ratio: 16 / 9 !important;
-    object-fit: cover !important;
-    box-shadow: 0 22px 50px rgba(0, 0, 0, 0.40) !important;
+    min-height: 0 !important;
+    padding: 14px 5% 16px !important;
   }
-
-  @media (max-width: 1100px) {
-    .residences {
-      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) !important;
-      gap: 32px !important;
-    }
+  .site-footer .footer-brand {
+    width: 100% !important;
+    justify-content: center !important;
+    justify-self: center !important;
+    gap: 10px !important;
   }
-
-  @media (max-width: 900px) {
-    .residences {
-      grid-template-columns: minmax(0, 1fr) !important;
-      gap: 28px !important;
-      padding: 62px 6% !important;
-    }
-
-    .residence-video {
-      max-height: 60vh !important;
-    }
+  .site-footer > p, .site-footer .copyright {
+    width: 100% !important;
+    margin: 0 !important;
+    text-align: center !important;
+    justify-self: center !important;
+    font-size: 12px !important;
+    line-height: 1.5 !important;
   }
-
-  .contact {
-    padding-bottom: 50px !important;
+  .fab-stack a.float-button {
+    right: 14px !important;
+    width: 50px !important;
+    height: 50px !important;
   }
-
-  .qr-band {
-    background: #4b101d;
-    padding: 55px 8%;
-    padding-right: 95px;
+  .fab-stack a.float-button svg {
+    width: 24px;
+    height: 24px;
   }
+  #whatsappFloat svg { width: 26px; height: 26px; }
+  .fab-stack a.float-button::before { display: none; }
+  #callFloat { top: calc(50% - 87px) !important; bottom: auto !important; }
+  #whatsappFloat { top: calc(50% - 25px) !important; bottom: auto !important; }
+  #cabFloat { top: calc(50% + 37px) !important; bottom: auto !important; }
+}
+@media (max-width: 760px) {
+  .overview-copy p.overview-area { font-size: 18px !important; }
+  .overview-copy p.overview-area strong { font-size: 21px !important; }
+  .overview-copy p.overview-price { font-size: 18px !important; }
+  .overview-copy p.overview-price strong { font-size: 38px !important; }
+  .overview-copy ul.overview-points li { font-size: 16px !important; }
+}
 
+.residences {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, .9fr) !important;
+  gap: 50px !important;
+  align-items: center !important;
+  padding: 90px 4% !important;
+  overflow: hidden !important;
+}
+.residence-photo-wrap { width: 100% !important; min-width: 0 !important; }
+.residence-video {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 16 / 9 !important;
+  object-fit: cover !important;
+  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.40) !important;
+}
+@media (max-width: 1100px) {
+  .residences {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) !important;
+    gap: 32px !important;
+  }
+}
+@media (max-width: 900px) {
+  .residences {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 28px !important;
+    padding: 62px 6% !important;
+  }
+  .residence-video { max-height: 60vh !important; }
+}
+
+.contact { padding-bottom: 50px !important; }
+.qr-band {
+  background: #4b101d;
+  padding: 55px 8%;
+  padding-right: 95px;
+}
+.qr-band-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 50px;
+}
+.qr-band-img {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+  background: #ffffff;
+  padding: 8px;
+  flex-shrink: 0;
+  display: block;
+}
+.qr-band-text p {
+  color: #ffffff;
+  font-family: "Montserrat", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.75;
+  margin: 0 0 12px;
+}
+.qr-band-text p:last-child { margin-bottom: 0; }
+.qr-band-text .qr-band-title {
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+@media (max-width: 900px) {
+  .qr-band { padding: 40px 6%; }
   .qr-band-inner {
-    max-width: 1100px;
-    margin: 0 auto;
-    display: flex;
-    align-items: flex-start;
-    gap: 50px;
+    flex-direction: column;
+    align-items: center;
+    gap: 26px;
   }
+  .qr-band-img { width: 150px; height: 150px; }
+  .qr-band-text { text-align: left; }
+  .qr-band-text p { font-size: 12.5px; }
+}
 
-  .qr-band-img {
-    width: 180px;
-    height: 180px;
-    object-fit: contain;
-    background: #ffffff;
-    padding: 8px;
-    flex-shrink: 0;
-    display: block;
+.promo-image-link {
+  display: block !important;
+  cursor: default !important;
+  pointer-events: none !important;
+}
+.promo-image-link img {
+  filter: none !important;
+  -webkit-filter: none !important;
+  cursor: default !important;
+}
+
+/* FLOOR PLANS */
+.floor-plans {
+  background: #f8f4eb;
+  padding: 90px 6%;
+}
+.floor-plans-grid {
+  width: 100%;
+  max-width: 1200px;
+  margin: 42px auto 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+.floor-plan-card {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid rgba(201, 164, 92, .65);
+  box-shadow: 0 14px 35px rgba(41, 8, 16, .13);
+  text-decoration: none;
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity .7s ease, transform .7s ease, box-shadow .35s ease;
+  will-change: transform, opacity;
+}
+.floor-plan-card.reveal-ready {
+  opacity: 0;
+  transform: translateX(-85px) translateY(0);
+}
+.floor-plan-card:nth-child(even).reveal-ready {
+  transform: translateX(85px) translateY(0);
+}
+.floor-plan-card.reveal-ready.is-visible {
+  opacity: 1;
+  transform: translateX(0) translateY(0);
+}
+.floor-plan-card:hover {
+  transform: translateX(0) translateY(-8px);
+  box-shadow: 0 22px 42px rgba(41, 8, 16, .22);
+}
+.floor-plan-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #ffffff;
+  filter: blur(7px) !important;
+  -webkit-filter: blur(7px) !important;
+  transform: scale(1.04);
+  transition: transform .45s ease, filter .3s ease;
+}
+.floor-plan-card:hover img {
+  filter: blur(7px) !important;
+  -webkit-filter: blur(7px) !important;
+  transform: scale(1.08);
+}
+.floor-plan-download {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 62px;
+  height: 62px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translate(-50%, -50%);
+  color: #4b101d;
+  background: #c9a45c;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .28);
+  pointer-events: none;
+  animation: floorPlanDownloadPulse 2s ease-in-out infinite;
+  transition: background .3s ease, box-shadow .3s ease;
+}
+.floor-plan-download svg {
+  width: 29px;
+  height: 29px;
+  display: block;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.floor-plan-card:hover .floor-plan-download {
+  background: #ead6a3;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .38);
+}
+@keyframes floorPlanDownloadPulse {
+  0%, 100% {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .28), 0 0 0 0 rgba(201, 164, 92, .45);
   }
-
-  .qr-band-text p {
-    color: #ffffff;
-    font-family: "Montserrat", sans-serif;
-    font-size: 13px;
-    font-weight: 400;
-    line-height: 1.75;
-    margin: 0 0 12px;
+  50% {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .28), 0 0 0 11px rgba(201, 164, 92, 0);
   }
-
-  .qr-band-text p:last-child {
-    margin-bottom: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .floor-plan-card, .floor-plan-card img, .floor-plan-download {
+    animation: none !important;
+    transition: none !important;
   }
-
-  .qr-band-text .qr-band-title {
-    font-size: 15px;
-    font-weight: 400;
-    letter-spacing: 2px;
-    margin-bottom: 14px;
+  .floor-plan-card.reveal-ready,
+  .floor-plan-card:nth-child(even).reveal-ready {
+    opacity: 1;
+    transform: none;
   }
-
-  @media (max-width: 900px) {
-    .qr-band {
-      padding: 40px 6%;
-    }
-
-    .qr-band-inner {
-      flex-direction: column;
-      align-items: center;
-      gap: 26px;
-    }
-
-    .qr-band-img {
-      width: 150px;
-      height: 150px;
-    }
-
-    .qr-band-text {
-      text-align: left;
-    }
-
-    .qr-band-text p {
-      font-size: 12.5px;
-    }
+}
+@media (max-width: 900px) {
+  .floor-plans-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
   }
-
-  /* Official Website URL anchor */
-  .official-anchor {
-    display: block;
-    height: 0;
-    scroll-margin-top: 0;
+}
+@media (max-width: 560px) {
+  .floor-plans { padding: 58px 5%; }
+  .floor-plans-grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 440px;
+    gap: 20px;
   }
+}
+.official-anchor {
+  display: block;
+  height: 0;
+  scroll-margin-top: 0;
+}
 </style>
 </head>
 
@@ -612,6 +604,7 @@
   <nav class="navigation" id="navigation">
     <a href="#home">Home</a>
     <a href="#overview">Overview</a>
+    <a href="#floor-plans">Floor Plans</a>
     <a href="#gallery">Gallery</a>
     <a href="#residences">Residences</a>
     <a href="#location">Location</a>
@@ -622,6 +615,7 @@
 <main class="main-scroll" id="mainScroll">
 
 <span id="official-website" class="official-anchor"></span>
+
 <section class="hero" id="home">
   <video class="hero-video" autoplay muted loop playsinline preload="auto" aria-label="Kumar Park Imperial residential video">
     <source src="hero-residential-film.webm" type="video/webm">
@@ -645,7 +639,7 @@
     </p>
 
     <div class="hero-meta">
-      <span>3 BHK RESIDENCES</span>
+      <span>3 BHK & 3.5 BHK RESIDENCES</span>
       <i>◆</i>
       <span>HADAPSAR, PUNE</span>
     </div>
@@ -678,11 +672,11 @@
 
     <div class="overview-copy">
       <p class="eyebrow">KUMAR PARK IMPERIAL</p>
-      <h3>Experience Premium<br>3 BHK Living</h3>
+      <h3>Experience Premium<br>3 BHK & 3.5 BHK Living</h3>
 
       <p class="overview-area">
         Discover thoughtfully designed spacious residences with carpet areas ranging from
-        <strong>1129 – 1345 Sq.Ft.</strong>
+        <strong>1114 – 1345 Sq.Ft.</strong>
       </p>
 
       <p class="overview-price">
@@ -702,6 +696,59 @@
   </div>
 </section>
 
+<section class="section floor-plans" id="floor-plans">
+  <div class="section-heading">
+    <p class="eyebrow">EXPLORE YOUR SPACE</p>
+    <h2>Floor <em>Plans</em></h2>
+  </div>
+
+  <div class="floor-plans-grid">
+
+    <a class="floor-plan-card"
+       href="https://wa.me/919029511365?text=Hello%2C%20I%20am%20interested%20in%20Kumar%20Park%20Imperial.%20Please%20share%20Floor%20Plan%201."
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Enquire on WhatsApp about Floor Plan 1">
+      <img src="floor-plan-1.png" alt="Kumar Park Imperial floor plan 1" loading="lazy">
+      <span class="floor-plan-download" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 3v12"></path>
+          <path d="m7 10 5 5 5-5"></path>
+          <path d="M5 19h14"></path>
+        </svg>
+      </span>
+    </a>
+
+    <a class="floor-plan-card"
+       href="https://wa.me/919029511365?text=Hello%2C%20I%20am%20interested%20in%20Kumar%20Park%20Imperial.%20Please%20share%20Floor%20Plan%202."
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Enquire on WhatsApp about Floor Plan 2">
+      <img src="floor-plan-2.png" alt="Kumar Park Imperial floor plan 2" loading="lazy">
+      <span class="floor-plan-download" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 3v12"></path>
+          <path d="m7 10 5 5 5-5"></path>
+          <path d="M5 19h14"></path>
+        </svg>
+      </span>
+    </a>
+
+    <a class="floor-plan-card"
+       href="https://wa.me/919029511365?text=Hello%2C%20I%20am%20interested%20in%20Kumar%20Park%20Imperial.%20Please%20share%20Floor%20Plan%203."
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Enquire on WhatsApp about Floor Plan 3">
+      <img src="floor-plan-3.png" alt="Kumar Park Imperial floor plan 3" loading="lazy">
+      <span class="floor-plan-download" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 3v12"></path>
+          <path d="m7 10 5 5 5-5"></path>
+          <path d="M5 19h14"></path>
+        </svg>
+      </span>
+    </a>
+
+  </div>
+</section>
+
 <section class="section gallery" id="gallery">
   <div class="section-heading">
     <p class="eyebrow">THE KUMAR PARK IMPERIAL CAMPAIGN</p>
@@ -712,14 +759,9 @@
   <div class="promo-grid">
 
     <article class="promo-card">
-      <a class="promo-image-link" href="https://wa.me/919029511365?text=Hello%2C%20I%20am%20interested%20in%20Kumar%20Park%20Imperial.%20Please%20share%20the%20complete%20project%20images%20and%20details." target="_blank" rel="noopener noreferrer" aria-label="Enquire about Kumar Park Imperial">
+      <div class="promo-image-link">
         <img src="campaign-1.png" alt="Kumar Park Imperial campaign 1" loading="lazy">
-        <span class="promo-eye-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" focusable="false">
-            <path d="M12 5C7 5 2.73 8.11 1 12c1.73 3.89 6 7 11 7s9.27-3.11 11-7c-1.73-3.89-6-7-11-7zm0 12a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-2.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/>
-          </svg>
-        </span>
-      </a>
+      </div>
       <div class="promo-caption">
         <h3>Discover Future Living</h3>
         <p>A glimpse of thoughtfully imagined 3 BHK living.</p>
@@ -727,14 +769,9 @@
     </article>
 
     <article class="promo-card">
-      <a class="promo-image-link" href="https://wa.me/919029511365?text=Hello%2C%20I%20am%20interested%20in%20Kumar%20Park%20Imperial.%20Please%20share%20the%20complete%20project%20images%20and%20details." target="_blank" rel="noopener noreferrer" aria-label="Enquire about Kumar Park Imperial">
+      <div class="promo-image-link">
         <img src="campaign-2.png" alt="Kumar Park Imperial campaign 2" loading="lazy">
-        <span class="promo-eye-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" focusable="false">
-            <path d="M12 5C7 5 2.73 8.11 1 12c1.73 3.89 6 7 11 7s9.27-3.11 11-7c-1.73-3.89-6-7-11-7zm0 12a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-2.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/>
-          </svg>
-        </span>
-      </a>
+      </div>
       <div class="promo-caption">
         <h3>A New Address of Life</h3>
         <p>Discover the lifestyle vision at Hadapsar.</p>
@@ -742,14 +779,9 @@
     </article>
 
     <article class="promo-card">
-      <a class="promo-image-link" href="https://wa.me/919029511365?text=Hello%2C%20I%20am%20interested%20in%20Kumar%20Park%20Imperial.%20Please%20share%20the%20complete%20project%20images%20and%20details." target="_blank" rel="noopener noreferrer" aria-label="Enquire about Kumar Park Imperial">
+      <div class="promo-image-link">
         <img src="campaign-3.png" alt="Kumar Park Imperial campaign 3" loading="lazy">
-        <span class="promo-eye-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" focusable="false">
-            <path d="M12 5C7 5 2.73 8.11 1 12c1.73 3.89 6 7 11 7s9.27-3.11 11-7c-1.73-3.89-6-7-11-7zm0 12a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-2.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/>
-          </svg>
-        </span>
-      </a>
+      </div>
       <div class="promo-caption">
         <h3>Designed Around You</h3>
         <p>Spaces envisioned for contemporary living.</p>
@@ -757,14 +789,9 @@
     </article>
 
     <article class="promo-card">
-      <a class="promo-image-link" href="https://wa.me/919029511365?text=Hello%2C%20I%20am%20interested%20in%20Kumar%20Park%20Imperial.%20Please%20share%20the%20complete%20project%20images%20and%20details." target="_blank" rel="noopener noreferrer" aria-label="Enquire about Kumar Park Imperial">
+      <div class="promo-image-link">
         <img src="campaign-4.png" alt="Kumar Park Imperial campaign 4" loading="lazy">
-        <span class="promo-eye-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" focusable="false">
-            <path d="M12 5C7 5 2.73 8.11 1 12c1.73 3.89 6 7 11 7s9.27-3.11 11-7c-1.73-3.89-6-7-11-7zm0 12a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-2.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0-5z"/>
-          </svg>
-        </span>
-      </a>
+      </div>
       <div class="promo-caption">
         <h3>Life Along the Skyline</h3>
         <p>A fresh perspective on elevated living.</p>
@@ -772,14 +799,9 @@
     </article>
 
     <article class="promo-card">
-      <a class="promo-image-link" href="https://wa.me/919029511365?text=Hello%2C%20I%20am%20interested%20in%20Kumar%20Park%20Imperial.%20Please%20share%20the%20complete%20project%20images%20and%20details." target="_blank" rel="noopener noreferrer" aria-label="Enquire about Kumar Park Imperial">
+      <div class="promo-image-link">
         <img src="campaign-5.png" alt="Kumar Park Imperial campaign 5" loading="lazy">
-        <span class="promo-eye-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" focusable="false">
-            <path d="M12 5C7 5 2.73 8.11 1 12c1.73 3.89 6 7 11 7s9.27-3.11 11-7c-1.73-3.89-6-7-11-7zm0 12a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-2.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0-5z"/>
-          </svg>
-        </span>
-      </a>
+      </div>
       <div class="promo-caption">
         <h3>Your Future, Your Address</h3>
         <p>Explore the Kumar Park Imperial campaign.</p>
@@ -787,14 +809,9 @@
     </article>
 
     <article class="promo-card">
-      <a class="promo-image-link" href="https://wa.me/919029511365?text=Hello%2C%20I%20am%20interested%20in%20Kumar%20Park%20Imperial.%20Please%20share%20the%20complete%20project%20images%20and%20details." target="_blank" rel="noopener noreferrer" aria-label="Enquire about Kumar Park Imperial">
+      <div class="promo-image-link">
         <img src="campaign-6.png" alt="Kumar Park Imperial campaign 6" loading="lazy">
-        <span class="promo-eye-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" focusable="false">
-            <path d="M12 5C7 5 2.73 8.11 1 12c1.73 3.89 6 7 11 7s9.27-3.11 11-7c-1.73-3.89-6-7-11-7zm0 12a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-2.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0-5z"/>
-          </svg>
-        </span>
-      </a>
+      </div>
       <div class="promo-caption">
         <h3>A Life Well Designed</h3>
         <p>Discover future living at Kumar Park Imperial.</p>
@@ -820,7 +837,7 @@
 
   <div class="residence-copy">
     <p class="eyebrow">YOUR IMPERIAL ADDRESS</p>
-    <h2>3 BHK <em>Residences</em></h2>
+    <h2>3 BHK & 3.5 BHK <em>Residences</em></h2>
 
     <p>
       Discover the upcoming residential offering at Kumar Park Imperial, Hadapsar, Pune.
@@ -834,17 +851,19 @@
   </div>
 </section>
 
+
 <section class="section location" id="location">
   <div class="location-copy">
     <p class="eyebrow">A CONNECTED ADDRESS</p>
-    <h2>Located in <em>Hadapsar, Pune</em></h2>
+    <h2>Located in <em>East Street, Pune</em></h2>
 
     <p>
-      Kumar Park Imperial by Kumar World, Hadapsar, Pune, Maharashtra.
+      Kumar Park Imperial by Kumar World, near Sahajanand Complex,
+      2416, East Street, Camp, Pune, Maharashtra 411001.
     </p>
 
     <a class="gold-button"
-       href="https://maps.app.goo.gl/XHXNWGJePBKnvXeT9?g_st=iw"
+       href="https://www.google.com/maps/search/?api=1&query=Sahajanand+Complex%2C+2416+East+Street%2C+Camp%2C+Pune%2C+Maharashtra+411001"
        target="_blank" rel="noopener noreferrer">
       Explore on Google Maps
     </a>
@@ -852,13 +871,15 @@
 
   <div class="map-frame">
     <iframe
-      src="https://maps.google.com/maps?q=Hadapsar%2C%20Pune&t=&z=13&ie=UTF8&iwloc=&output=embed"
-      title="Hadapsar Pune map"
+      src="https://maps.google.com/maps?q=Sahajanand%20Complex%2C%202416%20East%20Street%2C%20Camp%2C%20Pune%2C%20Maharashtra%20411001&z=17&output=embed"
+      title="Sahajanand Complex, East Street, Camp, Pune map"
       loading="lazy"
-      referrerpolicy="no-referrer-when-downgrade">
+      referrerpolicy="no-referrer-when-downgrade"
+      allowfullscreen>
     </iframe>
   </div>
 </section>
+
 
 <section class="section contact" id="contact">
   <div class="section-heading">
@@ -899,12 +920,11 @@
 <section class="qr-band" id="qrInfo">
   <div class="qr-band-inner">
     <img class="qr-band-img" src="qr-code.jpeg" alt="Scan QR code" loading="lazy">
-    
-<div class="qr-band-text">
-  <p class="qr-band-title">DISCLAIMER</p>
-  <p class="qr-disclaimer">This project is RERA registered. The information provided on this website is intended exclusively for informational purposes and should not be construed as an offer of services. Kumar Park Imperial by Kumar World. Channel Partner RERA Number: A52100000378. Project RERA PR1261012600792. The pricing information presented on this website is subject to alteration without advance notification, and the availability of properties cannot be guaranteed. The images showcased on this website are for representational purposes only and may not accurately reflect the actual properties. We may share your data with Real Estate Regulatory Authority (RERA) registered developers for further processing as necessary. Additionally, we may send updates and information to the mobile number or email address registered with us. All rights reserved. The content, design, and information on this website are protected by copyright and other intellectual property rights. Any unauthorized use or reproduction of the content may violate applicable laws. For accurate and up-to-date information regarding services, pricing, availability, and any other details, please contact us directly through the contact information provided on this website. Thank you for visiting our website. © 2026 Kumar World. All rights reserved.</p>
-</div>
 
+    <div class="qr-band-text">
+      <p class="qr-band-title">DISCLAIMER</p>
+      <p class="qr-disclaimer">This project is RERA registered. The information provided on this website is intended exclusively for informational purposes and should not be construed as an offer of services. Kumar Park Imperial by Kumar World. Channel Partner RERA Number: A52100000378. Project RERA PR1261012600792. The pricing information presented on this website is subject to alteration without advance notification, and the availability of properties cannot be guaranteed. The images showcased on this website are for representational purposes only and may not accurately reflect the actual properties. We may share your data with Real Estate Regulatory Authority (RERA) registered developers for further processing as necessary. Additionally, we may send updates and information to the mobile number or email address registered with us. All rights reserved. The content, design, and information on this website are protected by copyright and other intellectual property rights. Any unauthorized use or reproduction of the content may violate applicable laws. For accurate and up-to-date information regarding services, pricing, availability, and any other details, please contact us directly through the contact information provided on this website. Thank you for visiting our website. © 2026 Kumar World. All rights reserved.</p>
+    </div>
   </div>
 </section>
 
@@ -945,7 +965,7 @@
      aria-label="WhatsApp Kumar World"
      title="WhatsApp">
     <svg viewBox="0 0 24 24" aria-hidden="true">
-      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.173-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 00-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
     </svg>
   </a>
 
@@ -959,6 +979,7 @@
       <path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/>
     </svg>
   </a>
+
 </div>
 
 <div class="popup-overlay" id="leadPopup" aria-hidden="true">
@@ -1007,16 +1028,15 @@ document.addEventListener("DOMContentLoaded", function () {
     const navigation = document.getElementById("navigation");
     const menuToggle = document.getElementById("menuToggle");
 
-    // Sections that use the Official Website URL format
     const validSections = [
         "home",
         "overview",
+        "floor-plans",
         "gallery",
         "residences",
         "location"
     ];
 
-    // Convert a section name into its official website URL
     function updateOfficialURL(sectionId) {
         history.replaceState(
             null,
@@ -1027,7 +1047,6 @@ document.addEventListener("DOMContentLoaded", function () {
         );
     }
 
-    // Scroll to the correct section
     function openSection(sectionId, smooth = true) {
         const targetSection = document.getElementById(sectionId);
 
@@ -1039,31 +1058,25 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
-    // Handle navigation and logo clicks
     const navLinks = document.querySelectorAll(
         '#navigation a[href^="#"], .site-header .brand[href^="#"]'
     );
 
     navLinks.forEach(function (link) {
-
         link.addEventListener("click", function (event) {
 
             const targetId = link.getAttribute("href").substring(1);
 
-            // Logo click should open Home
             const actualTargetId =
                 targetId === "official-website" ? "home" : targetId;
 
-            // Only handle the five main sections
             if (!validSections.includes(actualTargetId)) return;
 
             event.preventDefault();
 
             openSection(actualTargetId, true);
-
             updateOfficialURL(actualTargetId);
 
-            // Close mobile menu after selecting a section
             if (navigation) {
                 navigation.classList.remove("active");
             }
@@ -1071,32 +1084,79 @@ document.addEventListener("DOMContentLoaded", function () {
             if (menuToggle) {
                 menuToggle.setAttribute("aria-expanded", "false");
             }
-
         });
-
     });
 
-    // Support direct URL opening and page refresh
     function openSectionFromURL() {
-
         const currentHash = window.location.hash;
 
         const match = currentHash.match(
-            /^#(home|overview|gallery|residences|location)-official-website$/
+            /^#(home|overview|floor-plans|gallery|residences|location)-official-website$/
         );
 
         if (match) {
             const sectionId = match[1];
 
-            // Wait briefly for page layout and other scripts
             setTimeout(function () {
                 openSection(sectionId, false);
             }, 150);
         }
     }
 
-    // Open the correct section if the page loads with an official URL
     openSectionFromURL();
+
+    /* Floor Plans animation: repeat whenever cards enter the screen */
+
+    const floorPlanCards = document.querySelectorAll(".floor-plan-card");
+
+    const reduceMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    if (floorPlanCards.length) {
+
+        if (reduceMotion) {
+
+            floorPlanCards.forEach(function (card) {
+                card.classList.add("is-visible");
+            });
+
+        } else if ("IntersectionObserver" in window) {
+
+            floorPlanCards.forEach(function (card, index) {
+                card.classList.add("reveal-ready");
+                card.style.transitionDelay = (index * 140) + "ms";
+            });
+
+            const floorPlanObserver = new IntersectionObserver(
+                function (entries) {
+
+                    entries.forEach(function (entry) {
+
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add("is-visible");
+                        } else {
+                            entry.target.classList.remove("is-visible");
+                        }
+
+                    });
+
+                },
+                { threshold: 0.15 }
+            );
+
+            floorPlanCards.forEach(function (card) {
+                floorPlanObserver.observe(card);
+            });
+
+        } else {
+
+            floorPlanCards.forEach(function (card) {
+                card.classList.add("is-visible");
+            });
+
+        }
+    }
 
 });
 </script>

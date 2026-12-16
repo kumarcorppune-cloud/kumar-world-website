@@ -1,3 +1,4 @@
+
 document.addEventListener("DOMContentLoaded", () => {
 
   // ==========================================
@@ -310,7 +311,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       clearTimeout(timer);
 
-      form.reset(); // also unticks the checkbox
+      form.reset();
 
       if (popup) {
         popup.classList.remove("active");
@@ -398,6 +399,49 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (reduceMotion) {
     document.documentElement.classList.add("kpi-reduced-motion");
+  }
+
+  // ==========================================
+  // 15. FLOOR PLANS REPEAT SCROLL ANIMATION
+  // ==========================================
+
+  const floorPlanCards = document.querySelectorAll(".floor-plan-card");
+
+  if (floorPlanCards.length) {
+    if (reduceMotion) {
+      floorPlanCards.forEach(card => card.classList.add("is-visible"));
+
+    } else if ("IntersectionObserver" in window) {
+
+      floorPlanCards.forEach((card, index) => {
+        card.classList.add("reveal-ready");
+        card.style.transitionDelay = `${index * 140}ms`;
+      });
+
+      const floorPlanObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+
+          if (entry.isIntersecting) {
+            // Card enters screen: play animation
+            entry.target.classList.add("is-visible");
+
+          } else {
+            // Card leaves screen: reset animation
+            entry.target.classList.remove("is-visible");
+          }
+
+        });
+      }, {
+        threshold: 0.15
+      });
+
+      floorPlanCards.forEach(card => {
+        floorPlanObserver.observe(card);
+      });
+
+    } else {
+      floorPlanCards.forEach(card => card.classList.add("is-visible"));
+    }
   }
 
 });
